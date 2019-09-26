@@ -1,6 +1,6 @@
 Welcome to the "SWE-573 Project Name PLaceholder" wiki!
 
-Please check documentation guide before submitting your edits.
+Please check documentation guide before submitting edits.
 
 Documentation Guide
 ===================
