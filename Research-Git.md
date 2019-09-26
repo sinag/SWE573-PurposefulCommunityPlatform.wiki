@@ -1,50 +1,79 @@
 # Git
-Git is a free and open source distributed version control system. Can be downloaded from Download link for Git
+Git is a free and open source distributed version control system.
 
-Version control is a system that records changes to a file or set of files over time so that we can recall specific versions later.
+Version control or revision control is a system that records changes to a file or set of files over time so that we can recall specific versions later.
 
-## GitHub
-GitHub is a web-based Git repository hosting service, which offers all of the distributed revision control and source code management (SCM) functionality of Git as well as adding its own features such as issue tracking, labels, milestones and project management. Link for GitHub
+In computer software engineering, revision control is any kind of practice that tracks and provides control over changes to source code. Software developers sometimes use revision control software to maintain documentation and configuration files as well as source code.
 
-Especially we do not need GitHub to use Git. On the other hand GitHub is useful for code sharing and collaboration. Bitbucket, gitlab can also be the alternatives for GitHub. There are also gui tools to visualize version control workflows.
+As teams design, develop and deploy software, it is common for multiple versions of the same software to be deployed in different sites and for the software's developers to be working simultaneously on updates. Bugs or features of the software are often only present in certain versions (because of the fixing of some problems and the introduction of others as the program develops). Therefore, for the purposes of locating and fixing bugs, it is vitally important to be able to retrieve and run different versions of the software to determine in which version(s) the problem occurs. It may also be necessary to develop two versions of the software concurrently: for instance, where one version has bugs fixed, but no new features (branch), while the other version is where new features are worked on (trunk).
 
-## Advantages of GitHub
-Sharing our repositories.
-Accessing other user's repositories.
-Storing our local repositories in GitHub cloud as remote repository.
+At the simplest level, developers could simply retain multiple copies of the different versions of the program, and label them appropriately. This simple approach has been used in many large software projects. While this method can work, it is inefficient as many near-identical copies of the program have to be maintained. This requires a lot of self-discipline on the part of developers and often leads to mistakes. Since the code base is the same, it also requires granting read-write-execute permission to a set of developers, and this adds the pressure of someone managing permissions so that the code base is not compromised, which adds more complexity. Consequently, systems to automate some or all of the revision control process have been developed. This ensures that the majority of management of version control steps is hidden behind the scenes.
+
+Moreover, in software development, legal and business practice and other environments, it has become increasingly common for a single document or snippet of code to be edited by a team, the members of which may be geographically dispersed and may pursue different and even contrary interests. Sophisticated revision control that tracks and accounts for ownership of changes to documents and code may be extremely helpful or even indispensable in such situations.
 
 ## Frequently used Git Commands
-These commands can be used in the terminal after installing Git. For details please refer to documentation Documentation for Git.
+These commands can be used in the terminal after installing Git. For details please refer to [Documentation for Git](https://git-scm.com/doc).
 
-`git --version`
+`$ git config --global user.name "[name]"` Sets the name you want atached to your commit transactions
 
-`git config --global user.name "John Doe"`
+`$ git config --global user.email "[email address]"` Sets the email you want atached to your commit transactions
 
-`git config --global user.email johndoe@example.com`
+`$ git config --global color.ui auto` Enables helpful colorization of command line output
 
-`git config --list`
+`$ git status` Lists all new or modified files to be commited
 
-`git init`
+`$ git add [file]` Snapshots the file in preparation for versioning
 
-`git status`
+`$ git reset [file]` Unstages the file, but preserve its contents
 
-`git add -A`
+`$ git diff` Shows file differences not yet staged
 
-`git add .`
+`$ git diff --staged` Shows file differences between staging and the last file version
 
-`git commit -m "message"`
+`$ git commit -m "[descriptive message]"` Records file snapshots permanently in version history
 
-`git push`
+`$ git branch` Lists all local branches in the current repository
 
-`git log`
+`$ git branch [branch-name]` Creates a new branch
 
-`git clone`
+`$ git checkout [branch-name]` Switches to the specified branch and updates the working directory
 
-`git branch`
+`$ git merge [branch]` Combines the specified branch’s history into the current branch
 
-`git merge`
+`$ git branch -d [branch-name]` Deletes the specified branch
+
+`$ git rm [file]` Deletes the file from the working directory and stages the deletion
+
+`$ git rm --cached [file]` Removes the file from version control but preserves the file locally
+
+`$ git mv [file-original] [file-renamed]` Changes the file name and prepares it for commit
+
+`$ git log` Lists version history for the current branch
+
+`$ git log --follow [file]` Lists version history for a file, including renames
+
+`$ git diff [first-branch]...[second-branch]` Shows content differences between two branches
+
+`$ git show [commit]` Outputs metadata and content changes of the specified commit
+
+`$ git stash` Temporarily stores all modified tracked files
+
+`$ git stash list` Lists all stashed changesets
+
+`$ git stash pop` Restores the most recently stashed files
+
+`$ git stash drop` Discards the most recently stashed changeset
+
+`$ git fetch [bookmark]` Downloads all history from the repository bookmark
+
+`$ git merge [bookmark]/[branch]` Combines bookmark’s branch into current local branch
+
+`$ git push [alias] [branch]` Uploads all local branch commits to GitHub
+
+`$ git pull` Downloads bookmark history and incorporates changes
 
 ## Resources
+* [Wikipedia Version Control](https://en.wikipedia.org/wiki/Version_control)
 * [Wikipedia](https://en.wikipedia.org/wiki/Git)
 * [Microsoft's github repositories](https://microsoft.github.io/)
 * [Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
