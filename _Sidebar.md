@@ -1,3 +1,4 @@
 Sitemap
 ================
 * [Home](https://github.com/sinag/SWE-573/wiki)
+* [Abbreviations](https://github.com/sinag/SWE-573/wiki/Abbreviations)
