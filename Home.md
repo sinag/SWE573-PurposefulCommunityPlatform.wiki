@@ -8,3 +8,8 @@ Documentation Guide
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [Formatting](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
 * [Syntax Highlighting](https://github.com/github/linguist/blob/master/lib/linguist/languages.yml)
+
+Supplementary Documents
+=======================
+* [Assignment0 - Time Management - All semester](https://github.com/sinag/SWE-573/blob/master/documents/assignments/assignment0.pdf)
+* [Assignment1 - Project Repository Setup](https://github.com/sinag/SWE-573/blob/master/documents/assignments/assignment1.pdf)
