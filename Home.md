@@ -8,6 +8,7 @@ Documentation Guide
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [Formatting](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
 * [Syntax Highlighting](https://github.com/github/linguist/blob/master/lib/linguist/languages.yml)
+* [Abbreviations](https://github.com/sinag/SWE-573/wiki/Abbreviations)
 
 Supplementary Documents
 =======================
