@@ -9,6 +9,7 @@ Documentation Guide
 * [Formatting](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
 * [Syntax Highlighting](https://github.com/github/linguist/blob/master/lib/linguist/languages.yml)
 * [Abbreviations](https://github.com/sinag/SWE-573/wiki/Abbreviations)
+* [Emoji Markup Reference](https://gist.github.com/rxaviers/7360908)
 
 Supplementary Documents
 =======================
