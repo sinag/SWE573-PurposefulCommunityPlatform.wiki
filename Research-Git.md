@@ -16,33 +16,33 @@ Storing our local repositories in GitHub cloud as remote repository.
 ## Frequently used Git Commands
 These commands can be used in the terminal after installing Git. For details please refer to documentation Documentation for Git.
 
-git --version
+`git --version`
 
-git config --global user.name "John Doe"
+`git config --global user.name "John Doe"`
 
-git config --global user.email johndoe@example.com
+`git config --global user.email johndoe@example.com`
 
-git config --list
+`git config --list`
 
-git init
+`git init`
 
-git status
+`git status`
 
-git add -A
+`git add -A`
 
-git add .
+`git add .`
 
-git commit -m "message"
+`git commit -m "message"`
 
-git push
+`git push`
 
-git log
+`git log`
 
-git clone
+`git clone`
 
-git branch
+`git branch`
 
-git merge
+`git merge`
 
 ## Resources
 * [Wikipedia](https://en.wikipedia.org/wiki/Git)
