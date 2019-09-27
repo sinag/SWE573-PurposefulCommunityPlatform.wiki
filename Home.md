@@ -1,4 +1,4 @@
-Welcome to the "SWE-573 Project Name PLaceholder" wiki!
+Welcome to the "SWE-573 Project Name Placeholder" wiki!
 
 Please check documentation guide before submitting edits.
 
