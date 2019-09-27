@@ -26,3 +26,4 @@ Things to Know
 Research Topics
 ===================
 * [Git](https://github.com/sinag/SWE-573/wiki/Research-Git)
+* [Wikidata](https://github.com/sinag/SWE-573/wiki/Research-Wikidata)
