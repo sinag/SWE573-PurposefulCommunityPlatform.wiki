@@ -15,3 +15,10 @@ Supplementary Documents
 =======================
 * [Assignment0 - Time Management - All semester](https://github.com/sinag/SWE-573/blob/master/documents/assignments/assignment0.pdf)
 * [Assignment1 - Project Repository Setup](https://github.com/sinag/SWE-573/blob/master/documents/assignments/assignment1.pdf)
+
+Things to Know
+=======================
+* [SOLID](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design))
+* [Software Design Patterns](https://en.wikipedia.org/wiki/Software_design_pattern)
+* [Coding Conventions](https://en.wikipedia.org/wiki/Coding_conventions)
+* [Programming Style](https://en.wikipedia.org/wiki/Programming_style)
