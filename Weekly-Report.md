@@ -1,0 +1,16 @@
+# Weekly Report
+This page will be used to track eﬀort spend on this repository in terms of time, task, and nature of work
+
+Week         | Issue Id      | Task          | Duration      | Type of Work
+------------ | ------------- | ------------- | ------------- | -------------
+1 | 1 | Create initial readme | 10m | Documentation
+1 | 2 | Create initial wiki structure | 30m | Documentation
+1 | 3 | Import HW documents | 5m | Repository
+1 | 4 | Share repository with instructor | 1m | Task
+1 | 5 | Create labels | 20m | Repository
+1 | 10 | Create github project | 15m | Repository
+1 | 11 | Fix commit authors | 20m | Repository
+1 | 12 | Update automation for default project | 15m | Repository
+1 | 14 | Create weekly report template | 10m | Documentation
+1 | 8 | Research and document Git | 120m | Research & Documentation
+1 | 9 | Research and document Wikidata | 120m | Research & Documentation
