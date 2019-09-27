@@ -22,3 +22,7 @@ Things to Know
 * [Software Design Patterns](https://en.wikipedia.org/wiki/Software_design_pattern)
 * [Coding Conventions](https://en.wikipedia.org/wiki/Coding_conventions)
 * [Programming Style](https://en.wikipedia.org/wiki/Programming_style)
+
+Research Topics
+===================
+* [Git](https://github.com/sinag/SWE-573/wiki/Research-Git)
