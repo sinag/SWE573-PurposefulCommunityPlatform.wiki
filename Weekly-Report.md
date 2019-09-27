@@ -1,4 +1,3 @@
-# Weekly Report
 This page will be used to track eﬀort spend on this repository in terms of time, task, and nature of work
 
 Week         | Issue Id      | Task          | Duration      | Type of Work
