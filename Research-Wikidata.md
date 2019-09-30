@@ -8,7 +8,7 @@ Wikidata acts as central storage for the structured data of its Wikimedia sister
 
 The MediaWiki action API is a web service that allows access to some wiki-features like authentication, page operations, and search. 
 
-It can provide meta information about the wiki and the logged-in user
+It can provide meta information about the wiki and the logged-in user.
 
 ### Endpoint
 All Wikimedia wikis have endpoints that follow this pattern: `https://www.example.org/w/api.php`
