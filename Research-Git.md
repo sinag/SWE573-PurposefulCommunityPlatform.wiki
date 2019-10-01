@@ -74,7 +74,7 @@ These commands can be used in the terminal after installing Git. For details ple
 
 ## Resources
 * [Wikipedia Version Control](https://en.wikipedia.org/wiki/Version_control)
-* [Wikipedia](https://en.wikipedia.org/wiki/Git)
+* [Wikipedia Git](https://en.wikipedia.org/wiki/Git)
 * [Microsoft's github repositories](https://microsoft.github.io/)
 * [Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
 * [Visual Studio Git Extension Sourcecode](https://github.com/github/VisualStudio)
