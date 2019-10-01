@@ -78,7 +78,6 @@ These commands can be used in the terminal after installing Git. For details ple
 * [Microsoft's github repositories](https://microsoft.github.io/)
 * [Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
 * [Visual Studio Git Extension Sourcecode](https://github.com/github/VisualStudio)
-* [Markdown](https://guides.github.com/features/mastering-markdown/)
 * [Github Flow](https://guides.github.com/introduction/flow/)
 * [Git online test](https://try.github.io/)
 * [Visual Studio Git Integration](https://visualstudio.github.com/)
