@@ -83,7 +83,7 @@ These commands can be used in the terminal after installing Git. For details ple
 * [Git online test](https://try.github.io/)
 * [Visual Studio Git Integration](https://visualstudio.github.com/)
 * [Github issues extension](https://visualstudiogallery.msdn.microsoft.com/e4ba5ebd-bcd5-4e20-8375-bb8cbdd71d7e)
-* [Submodules 2](https://chrisjean.com/git-submodules-adding-using-removing-and-updating/)
+* [Submodules](https://chrisjean.com/git-submodules-adding-using-removing-and-updating/)
 * [https://git-scm.com/](https://git-scm.com/) 
 * [http://staruml.io/](http://staruml.io/)
 * [https://git-scm.com/book/en/v1/Git-Branching-Basic-Branching-and-Merging](https://git-scm.com/book/en/v1/Git-Branching-Basic-Branching-and-Merging)
