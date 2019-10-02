@@ -6,7 +6,7 @@ Project Details
 ===============
 * [Project Description](https://github.com/sinag/SWE-573/wiki/Project-Description)
 * [_Project Plan_]()
-* [_Project Requirements_]()
+* [Project Requirements](https://github.com/sinag/SWE-573/wiki/Requirements)
 
 Documentation Guide
 ===================
