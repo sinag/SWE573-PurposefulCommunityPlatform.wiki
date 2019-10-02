@@ -14,3 +14,4 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 1 | 8 | Research and document Git | 120m | Research & Documentation
 1 | 9 | Research and document Wikidata | 120m | Research & Documentation
 2 | 13 | Reflect project details | 60m | Documentation
+2 | 21 | Create requirements document | 180m | Documentation
