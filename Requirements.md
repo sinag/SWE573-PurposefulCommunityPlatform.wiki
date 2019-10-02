@@ -6,17 +6,17 @@
 1.1. Purpose  
 1.2. Overview  
 1.3. Environmental Characteristics  
-  1.3.1. Hardware  
-  1.3.2. Software  
-  1.3.3. Usability
-2. Goals of Implementation
+1.3.1. Hardware  
+1.3.2. Software  
+1.3.3. Usability  
+2. Goals of Implementation  
 3. Overall Description  
 3.1. Product Functions  
 3.2. Platform Users and Characteristics  
-3.3. Product Glossary
+3.3. Product Glossary  
 4. Requirements  
-4.1. Functional Requirements
-4.2. Non-Functional Requirements
+4.1. Functional Requirements  
+4.2. Non-Functional Requirements  
 
 ## 1. Introduction
 
@@ -24,7 +24,7 @@
 This documents provides an overview of the Software Requirements Specification for "SWE-573 Class Project - Social Community" with system characteristics, description, functional and non-functional requirements, behavioral description and questions. The document aims to gather and analyze the specifications of Social Community Platform.
 
 ### 1.2. Overview
-The document examines the implementation goals in Section 2, overall description in Section 3 andfunctional and non-functional requirements in Section 4.
+The document examines the implementation goals in Section 2, overall description in Section 3, functional and non-functional requirements in Section 4.
 
 ### 1.3. Environmental Characteristics
  
@@ -72,7 +72,6 @@ To-Do
 | Req.No | Short Description | Details |
 |--------|:-----------------:|:--------|
 | 4.1.1 | Register | The platform should allow registration if a user wants to register to system. Name, surname, username, password should be entered. If all fields are valid, then the user should be saved to the user table in database. After successful registration, platform should redirect to login page. |
-
 
 ### 4.2. Non-Functional Requirements
 
