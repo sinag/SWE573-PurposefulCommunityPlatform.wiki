@@ -1,7 +1,5 @@
 # Software Requirements Specification
-
 ### Contents:
-
 1. Introduction  
 1.1. Purpose  
 1.2. Overview  
@@ -17,17 +15,12 @@
 4. Requirements  
 4.1. Functional Requirements  
 4.2. Non-Functional Requirements  
-
 ## 1. Introduction
-
 ### 1.1. Purpose
 This documents provides an overview of the Software Requirements Specification for "SWE-573 Class Project - Social Community" with system characteristics, description, functional and non-functional requirements, behavioral description and questions. The document aims to gather and analyze the specifications of Social Community Platform.
-
 ### 1.2. Overview
 The document examines the implementation goals in Section 2, overall description in Section 3, functional and non-functional requirements in Section 4.
-
 ### 1.3. Environmental Characteristics
- 
 #### 1.3.1. Hardware
 There are no requirements for a bare-metal server. For ease of use, cloud based service providers will be used. (PaaS and IaS services can be used, leaving out SaaS components)
 
@@ -36,10 +29,10 @@ Candidates for cloud providers:
 * Amazon Web Services
 
 #### 1.3.2. Software 
-Web Server: Any container supporting Java/Python
-Programming Language: Java/Python
-Database: PostgreSQL/MongoDB
-Frontend: Angular/React/Bootstrap
+Web Server: Any container supporting Java/Python  
+Programming Language: Java/Python  
+Database: PostgreSQL/MongoDB  
+Frontend: Angular/React/Bootstrap  
 
 In client side, the web application should be reachable from common web browsers with HTML 5.0 support.
 
