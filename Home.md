@@ -2,6 +2,12 @@ Welcome to the "SWE-573 Social Community" wiki!
 
 Please check documentation guide before submitting edits.
 
+Project Details
+===============
+* [Project Description](https://github.com/sinag/SWE-573/wiki/Project-Description)
+* [_Project Plan_]()
+* [_Project Requirements_]()
+
 Documentation Guide
 ===================
 * [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
