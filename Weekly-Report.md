@@ -13,3 +13,4 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 1 | 14 | Create weekly report template | 10m | Documentation
 1 | 8 | Research and document Git | 120m | Research & Documentation
 1 | 9 | Research and document Wikidata | 120m | Research & Documentation
+2 | 13 | Reflect project details | 60m | Documentation
