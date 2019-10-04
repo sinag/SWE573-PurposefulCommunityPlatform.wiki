@@ -65,11 +65,20 @@ To-Do
 | Req.No | Short Description | Type | Details |
 |--------|:-----------------:|:-----|:--------|
 | 4.1.1 | Register | Customer | The platform should allow registration if a user wants to register to system. Name, surname, username, password should be entered. If all fields are valid, then the user should be saved to the user table in database. After successful registration, platform should redirect to login page. |
-| 4.1.2 | Database | Product | Database used for the platform should be MongoDB or PostgreSQL
+| 4.1.2 | Database | Product | Database used for the platform should be MongoDB or PostgreSQL |
+| 4.1.3 | Programming Language | Product | Programming language used to implement the platform should be Java or Python |
+| 4.1.4 | Roles | Customer | Platform should have two different user roles. 1) Community builder - Can define data types, create new topics 2) Community user - Can join topics, can create content on predefined data types |
+| 4.1.5 | Content Evolution | Customer | Community knowledge should be changeable |
+| 4.1.6 | Default Data Type | Customer | Predefined data type will be textbox |
+| 4.1.7 | Custom Data Types | Customer | Community builders can select from custom data types (image,audio,video,text,enumeration,email,uri,date) |
+| 4.1.8 | Recommendation | Customer | When creating a new topic, recommendations from wikidata services will be used to relate topics to wikidata content using entered query text |
+| 4.1.9 | Front-end | Product | Platform front-end can be mobile or web application |
+| 4.1.10 | Behaviour 1 | Customer | Customer wants users of this platform to be able to use stored content on a topic to accumulate data - global map to see all birds for bird watching example |
+| 4.1.11 | Behaviour 2 | Customer | Customer wants users of this platform to be able to get required information quickly on a structured data - matching disaster victims with donations example
 
 
 ### 4.2. Non-Functional Requirements
 
-| Req.No | Short Description | Details |
-|--------|:-----------------:|:--------|
-| 4.2.1 | Placeholder | Details |
+| Req.No | Short Description | Type | Details |
+|--------|:-----------------:|:-----|:--------|
+| 4.2.1 | Placeholder | Type | Details |
