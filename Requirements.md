@@ -62,9 +62,11 @@ To-Do
 
 ### 4.1. Functional Requirements 
 
-| Req.No | Short Description | Details |
-|--------|:-----------------:|:--------|
-| 4.1.1 | Register | The platform should allow registration if a user wants to register to system. Name, surname, username, password should be entered. If all fields are valid, then the user should be saved to the user table in database. After successful registration, platform should redirect to login page. |
+| Req.No | Short Description | Type | Details |
+|--------|:-----------------:|:-----|:--------|
+| 4.1.1 | Register | Customer | The platform should allow registration if a user wants to register to system. Name, surname, username, password should be entered. If all fields are valid, then the user should be saved to the user table in database. After successful registration, platform should redirect to login page. |
+| 4.1.2 | Database | Product | Database used for the platform should be MongoDB or PostgreSQL
+
 
 ### 4.2. Non-Functional Requirements
 
