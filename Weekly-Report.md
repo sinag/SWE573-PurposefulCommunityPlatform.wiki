@@ -15,3 +15,7 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 1 | 9 | Research and document Wikidata | 120m | Research & Documentation
 2 | 13 | Reflect project details | 60m | Documentation
 2 | 21 | Create requirements document | 180m | Documentation
+2 | 22 | Select application server | 120m | Research
+2 | 19 | Select cloud provider | 60m | Research
+2 | 17 | Inspect java/python | 60m | Research
+2 | 23 | Setup development environment | 120m | Task
