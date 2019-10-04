@@ -75,6 +75,7 @@ To-Do
 | 4.1.9 | Front-end | Product | Platform front-end can be mobile or web application |
 | 4.1.10 | Behaviour 1 | Customer | Customer wants users of this platform to be able to use stored content on a topic to accumulate data - global map to see all birds for bird watching example |
 | 4.1.11 | Behaviour 2 | Customer | Customer wants users of this platform to be able to get required information quickly on a structured data - matching disaster victims with donations example
+| 4.1.12 | Cloud Hosting | Product | Project site should be hosted on the cloud and accessible any time |
 
 
 ### 4.2. Non-Functional Requirements
