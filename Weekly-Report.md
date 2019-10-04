@@ -19,3 +19,4 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 2 | 19 | Select cloud provider | 60m | Research
 2 | 17 | Inspect java/python | 60m | Research
 2 | 23 | Setup development environment | 120m | Task
+2 | 16 | Initial requirements from the class | 120m | Documentation
