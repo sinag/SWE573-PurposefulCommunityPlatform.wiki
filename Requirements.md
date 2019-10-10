@@ -114,7 +114,7 @@ CSDT can be created from the following field types;
 | Function | Builder | User | Anonymous | Administrator |
 |----------|:-------:|:----:|:---------:|:-------------:|
 | Register |||x||
-| Login ||x|||
+| Login |x|x||x|
 | Browse |x|x|x|x|
 | Create Community |x|||x|
 | Search Community |x|x|x|x|
