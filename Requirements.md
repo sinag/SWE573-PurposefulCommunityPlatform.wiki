@@ -64,23 +64,31 @@ The application development phases include `requirements analysis`(gathering req
 * Join community
 * Leave community
 * Create CSDT
-* Modify CSDT
+* Modify own CSDT
+* Delete own CSDT
+* Modify all CSDT
+* Delete all CSDT
 
 #### 3.1.3 Post
 * Read all posts inside a community
+* Modify own posts inside a community
 * Submit own posts inside a community
 * Delete own posts inside a community
 * Query all posts inside a community
 * Delete all posts inside a community
 
-#### 3.1.4 PDT
+#### 3.1.4 Administration
+* Delete users
+* Modify users
+
+#### 3.1.5 PDT
 PCP provides a primitive datatype for all communities.
 Common fields;
 * Title - used for short name, required
 * Description - used for detailed description
 * Semantic Tag - used for semantic search and relations, required
 
-#### 3.1.5 CSDT
+#### 3.1.6 CSDT
 Inherits all fields from PDT.
 A community can have multiple CSDT's
 CSDT can be created from the following field types;
@@ -106,6 +114,28 @@ CSDT can be created from the following field types;
 | Function | Builder | User | Anonymous | Administrator |
 |----------|:-------:|:----:|:---------:|:-------------:|
 | Register |||x||
+| Login ||x|||
+| Browse |x|x|x|x|
+| Create Community |x|||x|
+| Search Community |x|x|x|x|
+| Join Community |x|x||x|
+| Leave Community |x|x||x|
+| Delete Community ||||x|
+| Browse Community |x|x|x|x|
+| View Recommended Community |x|x|x|x|
+| Create CSDT |x|x||x|
+| Modify own CSDT |x|x||x|
+| Delete own CSDT |x|x||x|
+| Modify all CSDT ||||x|
+| Delete all CSDT ||||x|
+| Read Posts |x|x|x|x|
+| Submit Post |x|x||x|
+| Modify Own Posts |x|x||x|
+| Delete Own Posts |x|x||x|
+| Query All Posts |x|x|x|x|
+| Delete All Posts ||||x|
+| Delete Users ||||x|
+| Modify Users ||||x|
 
 ### 3.3. Product Glossary  
 * Community - A group of CSDTs having a particular characteristic in common
