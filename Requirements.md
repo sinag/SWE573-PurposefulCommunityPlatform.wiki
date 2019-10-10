@@ -63,11 +63,11 @@ The application development phases include `requirements analysis`(gathering req
 * View recommended communities
 * Join community
 * Leave community
-* Create CSDT
-* Modify own CSDT
-* Delete own CSDT
-* Modify all CSDT
-* Delete all CSDT
+* Create Sub Channel
+* Modify own Sub Channel
+* Delete own Sub Channel
+* Modify all Sub Channels
+* Delete all Sub Channels
 
 #### 3.1.3 Post
 * Read all posts inside a community
@@ -81,17 +81,17 @@ The application development phases include `requirements analysis`(gathering req
 * Delete users
 * Modify users
 
-#### 3.1.5 PDT
-PCP provides a primitive datatype for all communities.
+#### 3.1.5 Community Channel
+PCP provides a primitive datatype for all communities which is called "Community Channel".
 Common fields;
 * Title - used for short name, required
 * Description - used for detailed description
 * Semantic Tag - used for semantic search and relations, required
 
-#### 3.1.6 CSDT
-Inherits all fields from PDT.
-A community can have multiple CSDT's
-CSDT can be created from the following field types;
+#### 3.1.6 Sub Channel
+Sub channels are community specific datatypes which inherit all fields from "Community Channel" primitive datatype.
+A community can have multiple sub channels.
+Sub channel posts can use the following field types;
 * Image
 * Audio
 * Video
@@ -123,11 +123,11 @@ CSDT can be created from the following field types;
 | Delete Community ||||x|
 | Browse Community |x|x|x|x|
 | View Recommended Community |x|x|x|x|
-| Create CSDT |x|x||x|
-| Modify own CSDT |x|x||x|
-| Delete own CSDT |x|x||x|
-| Modify all CSDT ||||x|
-| Delete all CSDT ||||x|
+| Create Sub Channel |x|x||x|
+| Modify own Sub Channel |x|x||x|
+| Delete own Sub Channel |x|x||x|
+| Modify all Sub Channels ||||x|
+| Delete all Sub Channels ||||x|
 | Read Posts |x|x|x|x|
 | Submit Post |x|x||x|
 | Modify Own Posts |x|x||x|
@@ -138,13 +138,13 @@ CSDT can be created from the following field types;
 | Modify Users ||||x|
 
 ### 3.3. Product Glossary  
-* Community - A group of CSDTs having a particular characteristic in common
+* Community - A group of Sub Channels with subscribed users having a particular characteristic in common
 * Community Builder - Registered users who has "Builder" role
 * Community User - Registered user who has "User" role
 * Anonymous User - Unregistered users who has "Anonymous" role
 * Field - Representation of data in specific types
-* CSDT - A predefined structure used to gather data from users
-* PDT - Initial common structure of a community
+* Community Channel - Initial common datatype and official channel of a community (PDT)
+* Sub Channel - A predefined structure and sub category to gather data from community users in a structured way (CSDT)
 
 ## 4. Requirements  
 
@@ -157,7 +157,7 @@ CSDT can be created from the following field types;
 | 4.1.3 | Programming Language | Product | Programming language used to implement the platform should be Java or Python |
 | 4.1.4 | Roles | Customer | Platform should have two different user roles. 1) Community builder - Can define data types, create new topics 2) Community user - Can join topics, can create content on predefined data types |
 | 4.1.5 | Content Evolution | Customer | Community knowledge should be changeable |
-| 4.1.6 | Primitive Data Types | Customer | All communities will inherit PDT |
+| 4.1.6 | Primitive Data Types | Customer | All CSDTs will inherit PDTs from community |
 | 4.1.7 | Custom Data Types | Customer | Community builders can define CSDT from predefined types (image,audio,video,text,enumeration,email,uri,date) |
 | 4.1.8 | Recommendation | Customer | When creating a new topic, recommendations from wikidata services will be used to relate topics to wikidata content using entered query text |
 | 4.1.9 | Front-end | Product | Platform front-end can be mobile or web application |
