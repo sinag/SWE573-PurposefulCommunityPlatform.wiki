@@ -50,20 +50,72 @@ The application development phases include `requirements analysis`(gathering req
 ## 3. Overall Description  
 
 ### 3.1. Product Functions  
-To-Do
 
-### 3.2. Platform Users and Characteristics  
-To-Do
+#### 3.1.1 General
+* Register new user
+* Login
+* Browse anonymously
+
+#### 3.1.2 Community
+* Create new community
+* Delete community
+* Search for a community
+* View recommended communities
+* Join community
+* Leave community
+* Create CSDT
+* Modify CSDT
+
+#### 3.1.3 Post
+* Read all posts inside a community
+* Submit own posts inside a community
+* Delete own posts inside a community
+* Query all posts inside a community
+* Delete all posts inside a community
+
+#### 3.1.4 PDT
+PCP provides a primitive datatype for all communities.
+Common fields;
+* Title - used for short name, required
+* Description - used for detailed description
+* Semantic Tag - used for semantic search and relations, required
+
+#### 3.1.5 CSDT
+Inherits all fields from PDT.
+A community can have multiple CSDT's
+CSDT can be created from the following field types;
+* Image
+* Audio
+* Video
+* Text
+* Enumaration
+* Email
+* Url
+* Date
+
+### 3.2. Platform Roles and Functions  
+Builder
+User
+Anonymous
+Administrator
 
 ### 3.3. Product Glossary  
-To-Do
+
+* Community - 
+* Community Builder - Registered users who has "Builder" role
+* Community User - Registered user who has "User" role
+* Anonymous User - Unregistered users who has "Anonymous" role
+* Field -
+* CSDT -
+* PDT -
+
 
 ## 4. Requirements  
 
 ### 4.1. Functional Requirements 
 
-| Req.No | Short Description | Type | Details |
-|--------|:-----------------:|:-----|:--------|
+| Requirement | Short Description | Type | Details |
+|-------------|:-----------------:|:-----|:--------|
 | 4.1.1 | Register | Customer | The platform should allow registration if a user wants to register to system. Name, surname, username, password should be entered. If all fields are valid, then the user should be saved to the user table in database. After successful registration, platform should redirect to login page. |
 | 4.1.2 | Database | Product | Database used for the platform should be MongoDB or PostgreSQL |
 | 4.1.3 | Programming Language | Product | Programming language used to implement the platform should be Java or Python |
@@ -80,6 +132,12 @@ To-Do
 
 ### 4.2. Non-Functional Requirements
 
-| Req.No | Short Description | Type | Details |
+| Requirement No | Short Description | Type | Details |
 |--------|:-----------------:|:-----|:--------|
 | 4.2.1 | Placeholder | Type | Details |
+
+### 5. Assumptions
+
+| Assumption No | Short Description | Details |
+|---------------|:-----------------:|:--------|
+| 5.1 | Alter CSDT | When builder alters CSDT definition, we wont care about versioning, our policy will be to show what we can |
