@@ -94,21 +94,27 @@ CSDT can be created from the following field types;
 * Date
 
 ### 3.2. Platform Roles and Functions  
-Builder
-User
-Anonymous
-Administrator
+
+#### 3.2.1 Roles
+* Builder
+* User
+* Anonymous
+* Administrator
+
+#### 3.2.2 Roles & Functions
+
+| Function | Builder | User | Anonymous | Administrator |
+|----------|:-------:|:----:|:---------:|:-------------:|
+| Register |||x||
 
 ### 3.3. Product Glossary  
-
-* Community - 
+* Community - A group of CSDTs having a particular characteristic in common
 * Community Builder - Registered users who has "Builder" role
 * Community User - Registered user who has "User" role
 * Anonymous User - Unregistered users who has "Anonymous" role
-* Field -
-* CSDT -
-* PDT -
-
+* Field - Representation of data in specific types
+* CSDT - A predefined structure used to gather data from users
+* PDT - Initial common structure of a community
 
 ## 4. Requirements  
 
