@@ -1,4 +1,4 @@
-Welcome to the "SWE-573 Social Community" wiki!
+Welcome to the "SWE573 Purposefull Community Platform" wiki!
 
 Please check documentation guide before submitting edits.
 
