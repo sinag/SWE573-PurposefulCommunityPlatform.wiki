@@ -157,8 +157,8 @@ CSDT can be created from the following field types;
 | 4.1.3 | Programming Language | Product | Programming language used to implement the platform should be Java or Python |
 | 4.1.4 | Roles | Customer | Platform should have two different user roles. 1) Community builder - Can define data types, create new topics 2) Community user - Can join topics, can create content on predefined data types |
 | 4.1.5 | Content Evolution | Customer | Community knowledge should be changeable |
-| 4.1.6 | Default Data Type | Customer | Predefined data type will be textbox |
-| 4.1.7 | Custom Data Types | Customer | Community builders can select from custom data types (image,audio,video,text,enumeration,email,uri,date) |
+| 4.1.6 | Primitive Data Types | Customer | All communities will inherit PDT |
+| 4.1.7 | Custom Data Types | Customer | Community builders can define CSDT from predefined types (image,audio,video,text,enumeration,email,uri,date) |
 | 4.1.8 | Recommendation | Customer | When creating a new topic, recommendations from wikidata services will be used to relate topics to wikidata content using entered query text |
 | 4.1.9 | Front-end | Product | Platform front-end can be mobile or web application |
 | 4.1.10 | Behaviour 1 | Customer | Customer wants users of this platform to be able to use stored content on a topic to accumulate data - global map to see all birds for bird watching example |
