@@ -81,15 +81,15 @@ The application development phases include `requirements analysis`(gathering req
 * Delete users
 * Modify users
 
-#### 3.1.5 Community Channel
-PCP provides a primitive datatype for all communities which is called "Community Channel".
+#### 3.1.5 Root Channel
+PCP provides a primitive datatype for all communities which is called "Root Channel".
 Common fields;
 * Title - used for short name, required
 * Description - used for detailed description
 * Semantic Tag - used for semantic search and relations, required
 
 #### 3.1.6 Sub Channel
-Sub channels are community specific datatypes which inherit all fields from "Community Channel" primitive datatype.
+Sub channels are community specific datatypes which inherit all fields from "Root Channel" primitive datatype.
 A community can have multiple sub channels.
 Sub channel posts can use the following field types;
 * Image
@@ -143,7 +143,7 @@ Sub channel posts can use the following field types;
 * Community User - Registered user who has "User" role
 * Anonymous User - Unregistered users who has "Anonymous" role
 * Field - Representation of data in specific types
-* Community Channel - Initial common datatype and official channel of a community (PDT)
+* Root Channel - Initial common datatype and official channel of a community (PDT)
 * Sub Channel - A predefined structure and sub category to gather data from community users in a structured way (CSDT)
 
 ## 4. Requirements  
