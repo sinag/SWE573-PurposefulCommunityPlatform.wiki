@@ -7,6 +7,7 @@ Project Details
 * [Project Description](https://github.com/sinag/SWE-573/wiki/Project-Description)
 * [_Project Plan_]()
 * [Project Requirements](https://github.com/sinag/SWE-573/wiki/Requirements)
+* [Mockups](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/wiki/Mockups)
 
 Documentation Guide
 ===================
