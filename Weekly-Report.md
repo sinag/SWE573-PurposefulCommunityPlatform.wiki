@@ -22,4 +22,4 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 2 | 16 | Initial requirements from the class | 120m | Documentation
 3 | 31 | Update project information | 30m | Documentation
 3 | 29 | Update requirements | 120m | Documentation
-3 | 30 | Create mockups | 180m | Documentation
+3 | 30 | Create mockups | 240m | Documentation
