@@ -143,8 +143,10 @@ Sub channel posts can use the following field types;
 * Community User - Registered user who has "User" role
 * Anonymous User - Unregistered users who has "Anonymous" role
 * Field - Representation of data in specific types
-* Root Channel - Initial common datatype and official channel of a community (PDT)
-* Sub Channel - A predefined structure and sub category to gather data from community users in a structured way (CSDT)
+* Primitive Data Type - A basic structure to hold the predefined format of a community (Title, Description, Semantic Tag)
+* Community Specific Data Type - A custom structure to hold user created contents inside a community
+* Root Channel - Initial common datatype and official channel of a community (uses PDT)
+* Sub Channel - A predefined structure and sub category to gather data from community users in a structured way (uses CSDTs)
 
 ## 4. Requirements  
 
@@ -164,6 +166,7 @@ Sub channel posts can use the following field types;
 | 4.1.10 | Behaviour 1 | Customer | Customer wants users of this platform to be able to use stored content on a topic to accumulate data - global map to see all birds for bird watching example |
 | 4.1.11 | Behaviour 2 | Customer | Customer wants users of this platform to be able to get required information quickly on a structured data - matching disaster victims with donations example
 | 4.1.12 | Cloud Hosting | Product | Project site should be hosted on the cloud and accessible any time |
+| 4.1.13 | Data Types | CSDT can use these data types (Image,Audio,Video,Text,Enumaration,Email,Url,Date |
 
 
 ### 4.2. Non-Functional Requirements
