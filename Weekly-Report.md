@@ -23,3 +23,4 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 3 | 31 | Update project information | 30m | Documentation
 3 | 29 | Update requirements | 120m | Documentation
 3 | 30 | Create mockups | 240m | Documentation
+3 | 32 | Create a template project with java | 300m | Code
