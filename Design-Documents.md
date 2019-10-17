@@ -35,6 +35,9 @@
 | 1.2.15 | Delete Posts |
 | 1.2.16 | Delete Users |
 | 1.2.17 | Modify Users |
+| 1.2.18 | Get Semantic Tags |
+| 1.2.19 | Get Recommended Communities |
+| 1.2.20 | Get Recommended Posts |
 
 ## 2. Class Diagrams
 
