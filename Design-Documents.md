@@ -45,4 +45,7 @@
 [High resolution PDF version](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/class_diagram.pdf)
 
 ## 3. Sequence Diagrams
+### 3.1 Sequence Diagram for 1.2.4 Create Community
+![Sequence Diagram 1.2.4](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Sequence%20Diagram%201.2.4.png)
 
+[High resolution PDF version](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Sequence%20Diagram%201.2.4.pdf)
