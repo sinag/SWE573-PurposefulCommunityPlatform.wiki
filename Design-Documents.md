@@ -12,27 +12,28 @@
 |----|:----:|
 | 1.1.1 | Administrator |
 | 1.1.2 | Anonymous |
-| 1.1.2 | Registered User |
+| 1.1.3 | Registered User |
 
 ### 1.2 Use Case Definitions
-| Id | Name | Actors |
-|----|:----:|:------:|
-| 1.2.1 | Register | 1.1.2 |
-| 1.2.2 | Login | 1.1. |
-| 1.2.3 | Create Community | 1.1. |
-| 1.2.4 | Browse Community | 1.1. |
-| 1.2.5 | Join Community | 1.1. |
-| 1.2.6 | Leave Community | 1.1. |
-| 1.2.6 | Delete Community | 1.1. |
-| 1.2.7 | Create Sub Channel | 1.1. |
-| 1.2.8 | Modify Sub Channel | 1.1. |
-| 1.2.9 | Delete Sub Channel | 1.1. |
-| 1.2.10 |  | 1.1. |
-| 1.2.10 |  | 1.1. |
-| 1.2.10 |  | 1.1. |
-| 1.2.10 |  | 1.1. |
-| 1.2.10 |  | 1.1. |
-| 1.2.10 |  | 1.1. |
+| Id | Name |
+|----|:----:|
+| 1.2.1 | Create User |
+| 1.2.2 | Update User |
+| 1.2.3 | Login |
+| 1.2.4 | Create Community |
+| 1.2.5 | Browse Community |
+| 1.2.6 | Join Community |
+| 1.2.7 | Leave Community |
+| 1.2.8 | Delete Community |
+| 1.2.9 | Create Sub Channel |
+| 1.2.10 | Modify Sub Channel |
+| 1.2.11 | Delete Sub Channel |
+| 1.2.12 | Create Post |
+| 1.2.13 | Modify Post |
+| 1.2.14 | Browse Posts |
+| 1.2.15 | Delete Posts |
+| 1.2.16 | Delete Users |
+| 1.2.17 | Modify Users |
 
 ## 2. Class Diagrams
 
