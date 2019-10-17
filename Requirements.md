@@ -104,43 +104,42 @@ Sub channel posts can use the following field types;
 ### 3.2. Platform Roles and Functions  
 
 #### 3.2.1 Roles
-* Builder
-* User
+* Registered User
 * Anonymous
 * Administrator
 
 #### 3.2.2 Roles & Functions
 
-| Function | Builder | User | Anonymous | Administrator |
-|----------|:-------:|:----:|:---------:|:-------------:|
-| Register |||x||
-| Login |x|x||x|
-| Browse |x|x|x|x|
-| Create Community |x|||x|
-| Search Community |x|x|x|x|
-| Join Community |x|x||x|
-| Leave Community |x|x||x|
-| Delete Community ||||x|
-| Browse Community |x|x|x|x|
-| View Recommended Community |x|x|x|x|
-| Create Sub Channel |x|x||x|
-| Modify own Sub Channel |x|x||x|
-| Delete own Sub Channel |x|x||x|
-| Modify all Sub Channels ||||x|
-| Delete all Sub Channels ||||x|
-| Read Posts |x|x|x|x|
-| Submit Post |x|x||x|
-| Modify Own Posts |x|x||x|
-| Delete Own Posts |x|x||x|
-| Query All Posts |x|x|x|x|
-| Delete All Posts ||||x|
-| Delete Users ||||x|
-| Modify Users ||||x|
+| Function | Registered User | Anonymous | Administrator |
+|----------|:---------------:|:---------:|:-------------:|
+| Register ||x||
+| Login |x||x|
+| Browse |x|x|x|
+| Create Community |x||x|
+| Search Community |x|x|x|
+| Join Community |x||x|
+| Leave Community |x||x|
+| Delete Community |||x|
+| Browse Community |x|x|x|
+| View Recommended Community |x|x|x|
+| Create Sub Channel |x||x|
+| Modify own Sub Channel |x||x|
+| Delete own Sub Channel |x||x|
+| Modify all Sub Channels |||x|
+| Delete all Sub Channels |||x|
+| Read Posts |x|x|x|
+| Submit Post |x||x|
+| Modify Own Posts |x||x|
+| Delete Own Posts |x||x|
+| Query All Posts |x|x|x|
+| Delete All Posts |||x|
+| Delete Users |||x|
+| Modify Users |||x|
 
 ### 3.3. Product Glossary  
 * Community - A group of Sub Channels with subscribed users having a particular characteristic in common
-* Community Builder - Registered users who has "Builder" role
-* Community User - Registered user who has "User" role
+* Community Builder - Community User's who create new communities or custom data types
+* Community User - Registered user who has "Registered User" role
 * Anonymous User - Unregistered users who has "Anonymous" role
 * Field - Representation of data in specific types
 * Primitive Data Type - A basic structure to hold the predefined format of a community (Title, Description, Semantic Tag)
