@@ -40,6 +40,9 @@
 | 1.2.20 | Get Recommended Posts |
 
 ## 2. Class Diagrams
+![Class Diagram](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/class_diagram.png)
+
+[High resolution PDF version](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/class_diagram.pdf)
 
 ## 3. Sequence Diagrams
 
