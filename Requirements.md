@@ -166,7 +166,7 @@ Sub channel posts can use the following field types;
 | 4.1.11 | Behaviour 2 | Customer | Customer wants users of this platform to be able to get required information quickly on a structured data - matching disaster victims with donations example
 | 4.1.12 | Cloud Hosting | Product | Project site should be hosted on the cloud and accessible any time |
 | 4.1.13 | Data Types | CSDT can use these data types (Image,Audio,Video,Text,Enumaration,Email,Url,Date |
-
+| 4.1.14 | Builder Role | Registered users can create new communities and also define community specific data types |
 
 ### 4.2. Non-Functional Requirements
 
