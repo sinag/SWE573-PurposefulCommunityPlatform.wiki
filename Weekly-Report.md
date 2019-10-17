@@ -26,3 +26,5 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 3 | 32 | Create a template project with java | 300m | Code
 3 | 33 | Create a template project with Python | 120m | Code
 3 | 28 | Choose database | 120m | Research
+4 | 35 | Update requirements according to last lecture | 60m | Documentation
+4 | 36 | Begin creating design documents documentation | 300m | Documentation
