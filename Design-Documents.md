@@ -13,6 +13,7 @@
 | 1.1.1 | Administrator |
 | 1.1.2 | Anonymous |
 | 1.1.3 | Registered User |
+| 1.1.4 | Wikidata |
 
 ### 1.2 Use Case Definitions
 | Id | Name |
