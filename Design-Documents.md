@@ -42,7 +42,17 @@
 
 ### 1.3 Use Case Diagrams
 #### 1.3.1 Create Community (Use case 1.2.4)
+![Use Case Diagram 1.2.4](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Use%20Case%20Diagram%20-%201.2.4%20Create%20Community.png)
 
+[High resolution PDF version](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Use%20Case%20Diagram%20-%201.2.4%20Create%20Community.pdf)
+#### 1.3.2 Create Sub Channel (Use case 1.2.9)
+![Use Case Diagram 1.2.9](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Use%20Case%20Diagram%20-%201.2.9%20Create%20Sub%20Channel.png)
+
+[High resolution PDF version](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Use%20Case%20Diagram%20-%201.2.9%20Create%20Sub%20Channel.pdf)
+#### 1.3.3 Create Post (Use case 1.2.12)
+![Use Case Diagram 1.2.12](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Use%20Case%20Diagram%20-%201.2.12%20Create%20Post.png)
+
+[High resolution PDF version](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Use%20Case%20Diagram%20-%201.2.12%20Create%20Post.pdf)
 ## 2. Class Diagrams
 ![Class Diagram](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Class%20Diagram.png)
 
