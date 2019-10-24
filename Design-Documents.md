@@ -3,6 +3,7 @@
 1. Use Cases  
 1.1 Actors  
 1.2 Use Case Definitions  
+1.3 Use Case Diagrams   
 2. Class Diagrams  
 3. Sequence Diagrams   
 
@@ -38,6 +39,9 @@
 | 1.2.18 | Get Semantic Tags |
 | 1.2.19 | Get Recommended Communities |
 | 1.2.20 | Get Recommended Posts |
+
+### 1.3 Use Case Diagrams
+#### 1.3.1 Create Community (Use case 1.2.4)
 
 ## 2. Class Diagrams
 ![Class Diagram](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/class_diagram.png)
