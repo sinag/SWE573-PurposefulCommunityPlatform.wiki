@@ -3,7 +3,7 @@ Sitemap
 * [Home](https://github.com/sinag/SWE-573/wiki)
 * [Project Description](https://github.com/sinag/SWE-573/wiki/Project-Description)
 * [Requirements Specification](https://github.com/sinag/SWE-573/wiki/Requirements)
-* [Design Document](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/wiki/Design-Documents)
+* [Design Specification](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/wiki/Design-Documents)
 * [Mockups](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/wiki/Mockups)
 * [Abbreviations](https://github.com/sinag/SWE-573/wiki/Abbreviations)
 * [Supplementary Documents](https://github.com/sinag/SWE-573/wiki#supplementary-documents)
