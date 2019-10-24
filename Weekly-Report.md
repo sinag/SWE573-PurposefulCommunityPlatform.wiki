@@ -28,3 +28,4 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 3 | 28 | Choose database | 120m | Research
 4 | 35 | Update requirements according to last lecture | 60m | Documentation
 4 | 36 | Begin creating design documents documentation | 300m | Documentation
+5 | 37 | Update design documents | 300m | Documentation
