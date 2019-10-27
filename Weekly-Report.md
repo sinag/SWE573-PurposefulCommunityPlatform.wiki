@@ -30,3 +30,4 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 4 | 36 | Begin creating design documents documentation | 300m | Documentation
 5 | 37 | Update design documents | 300m | Documentation
 5 | 34 | Experiment with Django and Bootstrap | 300m | Code
+6 | 38 | Create initial Django project | 420 | Code
