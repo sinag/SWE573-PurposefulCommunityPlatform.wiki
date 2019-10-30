@@ -1,7 +1,7 @@
-# SWE573 Purposefull Community Platform
+# SWE573 Purposeful Community Platform
 This repository is created for the lecture "SWE573 - Software Development Practice" @ Boğaziçi University Software Engineering Department for fall 2019 semester.
 
-This project is about Purposefull Community Platform where registered members submit content to the site such as links, text posts, images and etc, on moderated topics. 
+This project is about Purposeful Community Platform where registered members submit content to the site such as links, text posts, images and etc, on moderated topics. 
 
 Topics are created by community builders who are able to define the community specific datatypes. 
 
