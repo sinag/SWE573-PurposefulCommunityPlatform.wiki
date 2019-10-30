@@ -6,4 +6,4 @@ List of commonly used abbreviations used in this documentation.
 * SDLC - Software development life cycle
 * PDT - Primitive data type
 * CSDT - Community specific data type
-* PCP - Purposefull Community Platform
+* PCP - Purposeful Community Platform
