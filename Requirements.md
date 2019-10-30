@@ -17,7 +17,7 @@
 4.2. Non-Functional Requirements  
 ## 1. Introduction
 ### 1.1. Purpose
-This documents provides an overview of the Software Requirements Specification for "SWE573 Class Project - Purposefull Community Platform" with system characteristics, description, functional and non-functional requirements, behavioral description and questions. The document aims to gather and analyze the specifications of Purposefull Community Platform.
+This documents provides an overview of the Software Requirements Specification for "SWE573 Class Project - Purposeful Community Platform" with system characteristics, description, functional and non-functional requirements, behavioral description and questions. The document aims to gather and analyze the specifications of Purposeful Community Platform.
 ### 1.2. Overview
 The document examines the implementation goals in Section 2, overall description in Section 3, functional and non-functional requirements in Section 4.
 ### 1.3. Environmental Characteristics
