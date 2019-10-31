@@ -34,3 +34,4 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 6 | 40 | Implement user login function | 300m | Code
 6 | 41 | Implement password reset function | 240m | Code
 6 | 39 | Implement user registration function | 300m | Code
+6 | 43 | Apply bootstrap to user forms | 180m | Code
