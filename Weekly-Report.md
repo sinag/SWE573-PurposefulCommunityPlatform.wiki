@@ -37,3 +37,4 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 6 | 43 | Apply bootstrap to user forms | 180m | Code
 7 | 24 | Setup cloud environment | 60m | Task
 7 | 44 | Create initial community creation form | 60m | Code
+7 | 45 | Create community delete form | 60m | Code
