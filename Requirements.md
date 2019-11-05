@@ -173,7 +173,7 @@ Sub channel posts can use the following field types;
 
 | Requirement No | Short Description | Type | Details |
 |--------|:-----------------:|:-----|:--------|
-| 4.2.1 | Placeholder | Type | Details |
+| 4.2.1 | Use with purpose | Usability | Guide users to use the site with purpose |
 
 ### 5. Assumptions
 
