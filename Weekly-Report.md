@@ -38,3 +38,5 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 7 | 24 | Setup cloud environment | 60m | Task
 7 | 44 | Create initial community creation form | 60m | Code
 7 | 45 | Create community delete form | 60m | Code
+7 | 47 | Implement community owner functionality | 60m | Code
+7 | 48 | Map delete and update functions to owner for community | 60m | Code
