@@ -41,3 +41,4 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 7 | 47 | Implement community owner functionality | 60m | Code
 7 | 48 | Map delete and update functions to owner for community | 60m | Code
 7 | 49 | Implement community subscription | 120m | Code
+7 | 54 | Community view can show real member count | 15m | Code
