@@ -42,3 +42,4 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 7 | 48 | Map delete and update functions to owner for community | 60m | Code
 7 | 49 | Implement community subscription | 120m | Code
 7 | 54 | Community view can show real member count | 15m | Code
+7 | 58 | Community can not be deleted, if there are related entities | 30m | Code
