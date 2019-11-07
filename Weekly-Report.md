@@ -43,3 +43,4 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 7 | 49 | Implement community subscription | 120m | Code
 7 | 54 | Community view can show real member count | 15m | Code
 7 | 58 | Community can not be deleted, if there are related entities | 30m | Code
+7 | 62 | Simplify password validation rules | 15m | Code
