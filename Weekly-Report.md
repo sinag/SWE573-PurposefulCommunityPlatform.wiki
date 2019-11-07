@@ -44,3 +44,8 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 7 | 54 | Community view can show real member count | 15m | Code
 7 | 58 | Community can not be deleted, if there are related entities | 30m | Code
 7 | 62 | Simplify password validation rules | 15m | Code
+7 | 60 | Create model for datatype | 30m | Code
+7 | 65 | Create model for property | 30m | Code
+7 | 66 | Create model for instance| 30m | Code
+7 | 68 | Create model for integer field| 30m | Code
+7 | 69 | Create model for text field| 30m | Code
