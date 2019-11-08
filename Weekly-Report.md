@@ -40,12 +40,13 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 7 | 45 | Create community delete form | 60m | Code
 7 | 47 | Implement community owner functionality | 60m | Code
 7 | 48 | Map delete and update functions to owner for community | 60m | Code
-7 | 49 | Implement community subscription | 120m | Code
-7 | 54 | Community view can show real member count | 15m | Code
-7 | 58 | Community can not be deleted, if there are related entities | 30m | Code
-7 | 62 | Simplify password validation rules | 15m | Code
-7 | 60 | Create model for datatype | 30m | Code
-7 | 65 | Create model for property | 30m | Code
-7 | 66 | Create model for instance| 30m | Code
-7 | 68 | Create model for integer field| 30m | Code
-7 | 69 | Create model for text field| 30m | Code
+8 | 49 | Implement community subscription | 120m | Code
+8 | 54 | Community view can show real member count | 15m | Code
+8 | 58 | Community can not be deleted, if there are related entities | 30m | Code
+8 | 62 | Simplify password validation rules | 15m | Code
+8 | 60 | Create model for datatype | 30m | Code
+8 | 65 | Create model for property | 30m | Code
+8 | 66 | Create model for instance| 30m | Code
+8 | 68 | Create model for integer field| 30m | Code
+8 | 69 | Create model for text field| 30m | Code
+8 | 76 | Split new models as new applications | 60m | Code
