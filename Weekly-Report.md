@@ -50,3 +50,6 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 8 | 68 | Create model for integer field| 30m | Code
 8 | 69 | Create model for text field| 30m | Code
 8 | 76 | Split new models as new applications | 60m | Code
+8 | 75 | Implement add new datatype function | 60m | Code
+8 | 80 | Implement update datatype function | 60m | Code
+8 | 81 | Implement delete datatype function | 60m | Code
