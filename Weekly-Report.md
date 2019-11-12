@@ -53,3 +53,5 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 8 | 75 | Implement add new datatype function | 60m | Code
 8 | 80 | Implement update datatype function | 60m | Code
 8 | 81 | Implement delete datatype function | 60m | Code
+9 | 82 | Implement add new property function for datatype | 60m | Code
+9 | 83 | Implement remove property function for datatype | 60m | Code
