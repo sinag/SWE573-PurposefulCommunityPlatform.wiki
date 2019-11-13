@@ -55,4 +55,5 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 8 | 81 | Implement delete datatype function | 60m | Code
 9 | 82 | Implement add new property function for datatype | 60m | Code
 9 | 83 | Implement remove property function for datatype | 60m | Code
-0 | 98 | New property link is broken | 15m | Code
+9 | 98 | New property link is broken | 15m | Code
+9 | 102 | Handling null values in post view | 20m | Code
