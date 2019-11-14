@@ -68,5 +68,5 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 9 | 89 | Implement required field functionality | 60m | Code
 9 | 104 | Required attribute rendering in post html | 60m | Code
 9 | 105 | Handle all datatypes in post crud operations | 90m | Code
-
+9 | 115 | Update post counts in views | 20m | Code
 
