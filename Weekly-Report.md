@@ -57,3 +57,16 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 9 | 83 | Implement remove property function for datatype | 60m | Code
 9 | 98 | New property link is broken | 15m | Code
 9 | 102 | Handling null values in post view | 20m | Code
+9 | 93 | Create community details page | 120m | Code
+9 | 98 | New property link is broken | 15m | Bug
+9 | 102 | Handling null values in post view  | 45m | Bug
+9 | 103 | New post reverse focus created item | 15m | Bug
+9 | 95 | Implement create new post function | 180m | Code
+9 | 97 | Implement delete post function | 90m | Code
+9 | 96 | Implement update post function | 90m | Code
+9 | 109 | New post and post type functions can be used only by members | 45m | Bug
+9 | 89 | Implement required field functionality | 60m | Code
+9 | 104 | Required attribute rendering in post html | 60m | Code
+9 | 105 | Handle all datatypes in post crud operations | 90m | Code
+
+
