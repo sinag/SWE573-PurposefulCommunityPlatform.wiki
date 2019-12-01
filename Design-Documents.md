@@ -43,30 +43,21 @@
 #### 1.3.1 Create Community (Use case 1.2.4)
 ![Use Case Diagram 1.2.4](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Use%20Case%20Diagram%20-%201.2.4%20Create%20Community.png)
 
-[High resolution PDF version](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Use%20Case%20Diagram%20-%201.2.4%20Create%20Community.pdf)
 #### 1.3.2 Create Custom DataType (Use case 1.2.9)
 ![Use Case Diagram 1.2.9](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Use%20Case%20Diagram%20-%201.2.9%20Create%20Sub%20Channel.png)
 
-[High resolution PDF version](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Use%20Case%20Diagram%20-%201.2.9%20Create%20Sub%20Channel.pdf)
 #### 1.3.3 Create Post (Use case 1.2.12)
 ![Use Case Diagram 1.2.12](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Use%20Case%20Diagram%20-%201.2.12%20Create%20Post.png)
 
-[High resolution PDF version](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Use%20Case%20Diagram%20-%201.2.12%20Create%20Post.pdf)
 ## 2. Class Diagrams
 ![Class Diagram](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Class%20Diagram.png)
-
-[High resolution PDF version](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Class%20Diagram.pdf)
 
 ## 3. Sequence Diagrams
 ### 3.1 Sequence Diagram for 1.2.4 Create Community
 ![Sequence Diagram 1.2.4](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Sequence%20Diagram%20-%201.2.4%20Create%20Community.png)
 
-[High resolution PDF version](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Sequence%20Diagram%20-%201.2.4%20Create%20Community.pdf)
 ### 3.2 Sequence Diagram for 1.2.9 Create Custom DataType
 ![Sequence Diagram 1.2.9](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Sequence%20Diagram%20-%201.2.9%20Create%20Sub%20Channel.png)
 
-[High resolution PDF version](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Sequence%20Diagram%20-%201.2.9%20Create%20Sub%20Channel.pdf)
 ### 3.2 Sequence Diagram for 1.2.12 Create Post
 ![Sequence Diagram 1.2.12](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Sequence%20Diagram%20-%201.2.12%20Create%20Post.png)
-
-[High resolution PDF version](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Sequence%20Diagram%20-%201.2.12%20Create%20Post.pdf)
