@@ -22,6 +22,20 @@
 6.3 Use Case Diagrams   
 7. Class Diagrams  
 8. Sequence Diagrams   
+8.1 Sequence Diagram for 1.2.4 Create Community  
+8.2 Sequence Diagram for 1.2.9 Create Custom DataType  
+8.3 Sequence Diagram for 1.2.12 Create Post  
+9. Mockups  
+9.1 Register New User  
+9.2 Login  
+9.3 Browse Community  
+9.4 View Generic Post  
+9.5 View Custom DataType Post  
+9.6 New Post - Select Community  
+9.7 New Custom DataType Post  
+9.8 New Custom DataType  
+9.9 New Custom DataType Field  
+10. Abbreviations  
 
 ## 1. Introduction
 ### 1.1. Purpose
@@ -212,7 +226,6 @@ Custom DataType posts can use the following field types;
 | 1.2.20 | Generic Search |
 | 1.2.21 | Custom Search |
 
-
 ### 6.3 Use Case Diagrams
 #### 6.3.1 Create Community (Use case 1.2.4)
 ![Use Case Diagram 1.2.4](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Use%20Case%20Diagram%20-%201.2.4%20Create%20Community.png)
@@ -263,3 +276,14 @@ Custom DataType posts can use the following field types;
 
 ### 9.9 New Custom DataType Field
 ![New Sub Channel Field](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/mockups/mockup_new_subchannel_add_field.png)
+
+## 10. Abbreviations 
+List of commonly used abbreviations used in this documentation.
+
+* IAS - Infrastructure as a service
+* PaaS - Platform as a service
+* SaaS - Software as a service
+* SDLC - Software development life cycle
+* PDT - Primitive data type
+* CSDT - Community specific data type
+* PCP - Purposeful Community Platform
