@@ -146,21 +146,20 @@ Custom DataType posts can use the following field types;
 
 ### 4.1. Functional Requirements 
 
-| Requirement | Short Description | Type | Details |
+| Requirement | Short Description | Perspective | Details |
 |-------------|:-----------------:|:-----|:--------|
-| 4.1.1 | Register | Customer | Users shall be able to register to the platform if they need to join communities and create custom DataType's. Users shall be able to register by providing Firstname, Lastname, username, password details. If all fields are valid, then the user should be saved to the user table in database. After successful registration, platform should redirect to login page. |
+| 4.1.1 | Register | User | Users shall be able to register to the platform if they need to join communities and create custom DataType's. Users shall be able to register by providing Firstname, Lastname, username, password details. If all fields are valid, then the user should be saved to the user table in database. After successful registration, platform should redirect to login page. |
 | 4.1.2 | Database | Product | Database used for the platform shall be MongoDB or PostgreSQL |
 | 4.1.3 | Programming Language | Product | Programming language used to implement the platform shall be Java or Python |
-| 4.1.4 | Roles | Customer | Platform shall provide users two user roles. 1) Community builder - Can define data types, create new communities 2) Community user - Can join communities, can create content on generic or predefined custom data types |
-| 4.1.5 | Content Evolution | Customer | Platform shall provide a way to evolve stored information. User created custom DataType's shall be evolved by adding or removing fields |
-| 4.1.6 | Generic Data Type | Customer | Generic DataType shall have Title, Description and Semantic Tag fields |
-| 4.1.7 | Custom Data Types | Customer | Custom DataType's shall inherit Title and Semantic Tag fields. Community builders shall be able to customize custom DataType's from predefined primitive types |
-| 4.1.8 | Recommendation | Customer | Platform shall provide users a way to relate communities or posts with recommendations from wikidata services. Platform shall provide suggestions to relate information to WikiData content using entered query text |
+| 4.1.4 | Roles | User | Platform shall provide users two user roles. 1) Community builder - Can define data types, create new communities 2) Community user - Can join communities, can create content on generic or predefined custom data types |
+| 4.1.5 | Content Evolution | User | Platform shall provide a way to evolve stored information. User created custom DataType's shall be evolved by adding or removing fields |
+| 4.1.6 | Generic Data Type | Product | Generic DataType shall have Title, Description and Semantic Tag fields |
+| 4.1.7 | Custom Data Types | Product | Custom DataType's shall inherit Title and Semantic Tag fields. Community builders shall be able to customize custom DataType's from predefined primitive types |
+| 4.1.8 | Recommendation | User | Platform shall provide users a way to relate communities or posts with recommendations from wikidata services. Platform shall provide suggestions to relate information to WikiData content using entered query text |
 | 4.1.9 | Front-end | Product | Platform front-end shall be mobile or web application |
-| 4.1.10 | Full-Text Search | Customer | Platform shall provide a full-text search funtion for users to search stored generic information inside communities. Users shall be able to query generic content with full-text search |
-| 4.1.11 | Filtered Search | Customer | Platform shall provide a custom search funtion for users to search stored information inside communities. Users shall be able to query stored custom content with filters on fields|
-| 4.1.12 | Cloud Hosting | Product | Project site should be hosted on the cloud and accessible any time |
-| 4.1.13 | Data Types | Platform shall provide users a way to create Custom DataType's using primitive types Image, Audio, Video, Text, Enumaration, Email, Url, Datetime, Number} |
+| 4.1.10 | Full-Text Search | User | Platform shall provide a full-text search funtion for users to search stored generic information inside communities. Users shall be able to query generic content with full-text search |
+| 4.1.11 | Filtered Search | User | Platform shall provide a custom search funtion for users to search stored information inside communities. Users shall be able to query stored custom content with filters on fields|
+| 4.1.12 | Data Types | User | Platform shall provide users a way to create Custom DataType's using primitive types Image, Audio, Video, Text, Enumaration, Email, Url, Datetime, Number} |
 
 ### 4.2. Non-Functional Requirements
 
