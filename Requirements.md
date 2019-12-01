@@ -63,11 +63,9 @@ The application development phases include `requirements analysis`(gathering req
 * View recommended communities
 * Join community
 * Leave community
-* Create Sub Channel
-* Modify own Sub Channel
-* Delete own Sub Channel
-* Modify all Sub Channels
-* Delete all Sub Channels
+* Create Custom DataType
+* Modify own Custom DataType
+* Delete own Custom DataType
 
 #### 3.1.3 Post
 * Read all posts inside a community
@@ -75,23 +73,22 @@ The application development phases include `requirements analysis`(gathering req
 * Submit own posts inside a community
 * Delete own posts inside a community
 * Query all posts inside a community
-* Delete all posts inside a community
 
 #### 3.1.4 Administration
 * Delete users
 * Modify users
 
 #### 3.1.5 Root Channel
-PCP provides a primitive datatype for all communities which is called "Root Channel".
+PCP provides a primitive datatype for all communities which is called "Generic DataType".
 Common fields;
 * Title - used for short name, required
 * Description - used for detailed description
 * Semantic Tag - used for semantic search and relations, required
 
-#### 3.1.6 Sub Channel
-Sub channels are community specific datatypes which inherit all fields from "Root Channel" primitive datatype.
-A community can have multiple sub channels.
-Sub channel posts can use the following field types;
+#### 3.1.6 Custom DataType
+Community specific datatypes which inherit fields "Title" and "Semantic Tag" from primitive structure "Generic DataType".
+A community can have multiple DataType's.
+Custom DataType posts can use the following field types;
 * Image
 * Audio
 * Video
@@ -100,7 +97,7 @@ Sub channel posts can use the following field types;
 * Email
 * Url
 * Datetime
-* Integer
+* Number
 
 ### 3.2. Platform Roles and Functions  
 
@@ -123,30 +120,27 @@ Sub channel posts can use the following field types;
 | Delete Community |||x|
 | Browse Community |x|x|x|
 | View Recommended Community |x|x|x|
-| Create Sub Channel |x||x|
-| Modify own Sub Channel |x||x|
-| Delete own Sub Channel |x||x|
-| Modify all Sub Channels |||x|
-| Delete all Sub Channels |||x|
+| Create Custom DataType |x||x|
+| Modify own Custom DataType |x||x|
+| Delete own Custom DataType |x||x|
 | Read Posts |x|x|x|
 | Submit Post |x||x|
 | Modify Own Posts |x||x|
 | Delete Own Posts |x||x|
 | Query All Posts |x|x|x|
-| Delete All Posts |||x|
 | Delete Users |||x|
 | Modify Users |||x|
 
 ### 3.3. Product Glossary  
-* Community - A group of Sub Channels with subscribed users having a particular characteristic in common
+* Community - A group of DataType's with subscribed users having a particular characteristic in common
 * Community Builder - Community User's who create new communities or custom data types
 * Community User - Registered user who has "Registered User" role
 * Anonymous User - Unregistered users who has "Anonymous" role
 * Field - Representation of data in specific types
 * Primitive Data Type - A basic structure to hold the predefined format of a community (Title, Description, Semantic Tag)
 * Community Specific Data Type - A custom structure to hold user created contents inside a community
-* Root Channel - Initial common datatype and official channel of a community (uses PDT)
-* Sub Channel - A predefined structure and sub category to gather data from community users in a structured way (uses CSDTs)
+* Generic DataType - Initial common datatype and official channel of a community
+* Custom DataType - A predefined structure and sub category to gather data from community users in a structured way
 
 ## 4. Requirements  
 
@@ -154,15 +148,15 @@ Sub channel posts can use the following field types;
 
 | Requirement | Short Description | Type | Details |
 |-------------|:-----------------:|:-----|:--------|
-| 4.1.1 | Register | Customer | The platform should allow registration if a user wants to register to system. Name, surname, username, password should be entered. If all fields are valid, then the user should be saved to the user table in database. After successful registration, platform should redirect to login page. |
-| 4.1.2 | Database | Product | Database used for the platform should be MongoDB or PostgreSQL |
-| 4.1.3 | Programming Language | Product | Programming language used to implement the platform should be Java or Python |
-| 4.1.4 | Roles | Customer | Platform should have two different user roles. 1) Community builder - Can define data types, create new topics 2) Community user - Can join topics, can create content on predefined data types |
-| 4.1.5 | Content Evolution | Customer | Community knowledge should be changeable |
-| 4.1.6 | Primitive Data Types | Customer | All CSDTs will inherit PDTs from community |
-| 4.1.7 | Custom Data Types | Customer | Community builders can define CSDT from predefined types (image,audio,video,text,enumeration,email,uri,date) |
-| 4.1.8 | Recommendation | Customer | When creating a new topic, recommendations from wikidata services will be used to relate topics to wikidata content using entered query text |
-| 4.1.9 | Front-end | Product | Platform front-end can be mobile or web application |
+| 4.1.1 | Register | Customer | Users shall be able to register to the platform if they need to join communities and create custom DataType's. Users shall be able to register by providing Firstname, Lastname, username, password details. If all fields are valid, then the user should be saved to the user table in database. After successful registration, platform should redirect to login page. |
+| 4.1.2 | Database | Product | Database used for the platform shall be MongoDB or PostgreSQL |
+| 4.1.3 | Programming Language | Product | Programming language used to implement the platform shall be Java or Python |
+| 4.1.4 | Roles | Customer | Platform shall provide users two user roles. 1) Community builder - Can define data types, create new communities 2) Community user - Can join communities, can create content on generic or predefined custom data types |
+| 4.1.5 | Content Evolution | Customer | Platform shall provide a way to evolve stored information. User created custom DataType's shall be evolved by adding or removing fields |
+| 4.1.6 | Generic Data Type | Customer | Generic DataType shall have Title, Description and Semantic Tag fields |
+| 4.1.7 | Custom Data Types | Customer | Custom DataType's shall inherit Title and Semantic Tag fields. Community builders shall be able to customize custom DataType's from predefined types (image,audio,video,text,enumeration,email,url,datetime) |
+| 4.1.8 | Recommendation | Customer | Platform shall provide users a way to relate communities or posts with recommendations from wikidata services. Platform shall provide suggestions to relate information to WikiData content using entered query text |
+| 4.1.9 | Front-end | Product | Platform front-end shall be mobile or web application |
 | 4.1.10 | Behaviour 1 | Customer | Customer wants users of this platform to be able to use stored content on a topic to accumulate data - global map to see all birds for bird watching example |
 | 4.1.11 | Behaviour 2 | Customer | Customer wants users of this platform to be able to get required information quickly on a structured data - matching disaster victims with donations example
 | 4.1.12 | Cloud Hosting | Product | Project site should be hosted on the cloud and accessible any time |
