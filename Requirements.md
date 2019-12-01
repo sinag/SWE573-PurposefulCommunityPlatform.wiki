@@ -157,8 +157,8 @@ Custom DataType posts can use the following field types;
 | 4.1.7 | Custom Data Types | Product | Custom DataType's shall inherit Title and Semantic Tag fields. Community builders shall be able to customize custom DataType's from predefined primitive types |
 | 4.1.8 | Recommendation | User | Platform shall provide users a way to relate communities or posts with recommendations from wikidata services. Platform shall provide suggestions to relate information to WikiData content using entered query text |
 | 4.1.9 | Front-end | Product | Platform front-end shall be mobile or web application |
-| 4.1.10 | Full-Text Search | User | Platform shall provide a full-text search funtion for users to search stored generic information inside communities. Users shall be able to query generic content with full-text search |
-| 4.1.11 | Filtered Search | User | Platform shall provide a custom search funtion for users to search stored information inside communities. Users shall be able to query stored custom content with filters on fields|
+| 4.1.10 | Full-Text Search | User | Platform shall provide a full-text search function for users to search stored generic information inside communities. Users shall be able to query generic content with full-text search |
+| 4.1.11 | Filtered Search | User | Platform shall provide a custom search function for users to search stored information inside communities. Users shall be able to query stored custom content with filters on fields|
 | 4.1.12 | Data Types | User | Platform shall provide users a way to create Custom DataType's using primitive types Image, Audio, Video, Text, Enumaration, Email, Url, Datetime, Number} |
 
 ### 4.2. Non-Functional Requirements
