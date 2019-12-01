@@ -62,7 +62,7 @@
 ![Sequence Diagram 1.2.4](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Sequence%20Diagram%20-%201.2.4%20Create%20Community.png)
 
 [High resolution PDF version](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Sequence%20Diagram%20-%201.2.4%20Create%20Community.pdf)
-### 3.2 Sequence Diagram for 1.2.9 Create Sub Channel
+### 3.2 Sequence Diagram for 1.2.9 Create Custom DataType
 ![Sequence Diagram 1.2.9](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Sequence%20Diagram%20-%201.2.9%20Create%20Sub%20Channel.png)
 
 [High resolution PDF version](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Sequence%20Diagram%20-%201.2.9%20Create%20Sub%20Channel.pdf)
