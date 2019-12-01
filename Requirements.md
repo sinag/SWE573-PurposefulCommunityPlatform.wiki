@@ -133,12 +133,12 @@ Custom DataType posts can use the following field types;
 
 ### 3.3. Product Glossary  
 * Community - A group of DataType's with subscribed users having a particular characteristic in common
+* DataType - A structure to hold information with predefined fields
 * Community Builder - Community User's who create new communities or custom data types
 * Community User - Registered user who has "Registered User" role
 * Anonymous User - Unregistered users who has "Anonymous" role
 * Field - Representation of data in specific types
 * Primitive Data Type - A basic structure to hold the predefined format of a community (Title, Description, Semantic Tag)
-* Community Specific Data Type - A custom structure to hold user created contents inside a community
 * Generic DataType - Initial common datatype and official channel of a community
 * Custom DataType - A predefined structure and sub category to gather data from community users in a structured way
 
