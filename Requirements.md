@@ -165,7 +165,7 @@ Custom DataType posts can use the following field types;
 
 | Requirement No | Short Description | Type | Details |
 |--------|:-----------------:|:-----|:--------|
-| 4.2.1 | Use with purpose | Usability | Guide users to use the site with purpose |
+| 4.2.1 | WikiData Tag Selection | Usability | Platform shall provide an easy to use way to select from recommended WikiData tags when entering Semantic Tag field data |
 
 ### 5. Assumptions
 
