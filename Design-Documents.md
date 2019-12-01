@@ -20,16 +20,13 @@
 | Id | Name |
 |----|:----:|
 | 1.2.1 | Create User |
-| 1.2.2 | Update User |
 | 1.2.3 | Login |
 | 1.2.4 | Create Community |
 | 1.2.5 | Browse Community |
 | 1.2.6 | Join Community |
 | 1.2.7 | Leave Community |
-| 1.2.8 | Delete Community |
-| 1.2.9 | Create Sub Channel |
-| 1.2.10 | Modify Sub Channel |
-| 1.2.11 | Delete Sub Channel |
+| 1.2.9 | Create Custom DataType |
+| 1.2.10 | Modify Custom DataType |
 | 1.2.12 | Create Post |
 | 1.2.13 | Modify Post |
 | 1.2.14 | Browse Posts |
@@ -38,14 +35,16 @@
 | 1.2.17 | Modify Users |
 | 1.2.18 | Get Semantic Tags |
 | 1.2.19 | Get Recommended Communities |
-| 1.2.20 | Get Recommended Posts |
+| 1.2.20 | Generic Search |
+| 1.2.21 | Custom Search |
+
 
 ### 1.3 Use Case Diagrams
 #### 1.3.1 Create Community (Use case 1.2.4)
 ![Use Case Diagram 1.2.4](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Use%20Case%20Diagram%20-%201.2.4%20Create%20Community.png)
 
 [High resolution PDF version](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Use%20Case%20Diagram%20-%201.2.4%20Create%20Community.pdf)
-#### 1.3.2 Create Sub Channel (Use case 1.2.9)
+#### 1.3.2 Create Custom DataType (Use case 1.2.9)
 ![Use Case Diagram 1.2.9](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Use%20Case%20Diagram%20-%201.2.9%20Create%20Sub%20Channel.png)
 
 [High resolution PDF version](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/blob/master/documents/design/Use%20Case%20Diagram%20-%201.2.9%20Create%20Sub%20Channel.pdf)
