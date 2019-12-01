@@ -78,7 +78,7 @@ The application development phases include `requirements analysis`(gathering req
 * Delete users
 * Modify users
 
-#### 3.1.5 Root Channel
+#### 3.1.5 Generic DataType
 PCP provides a primitive datatype for all communities which is called "Generic DataType".
 Common fields;
 * Title - used for short name, required
@@ -154,14 +154,13 @@ Custom DataType posts can use the following field types;
 | 4.1.4 | Roles | Customer | Platform shall provide users two user roles. 1) Community builder - Can define data types, create new communities 2) Community user - Can join communities, can create content on generic or predefined custom data types |
 | 4.1.5 | Content Evolution | Customer | Platform shall provide a way to evolve stored information. User created custom DataType's shall be evolved by adding or removing fields |
 | 4.1.6 | Generic Data Type | Customer | Generic DataType shall have Title, Description and Semantic Tag fields |
-| 4.1.7 | Custom Data Types | Customer | Custom DataType's shall inherit Title and Semantic Tag fields. Community builders shall be able to customize custom DataType's from predefined types (image,audio,video,text,enumeration,email,url,datetime) |
+| 4.1.7 | Custom Data Types | Customer | Custom DataType's shall inherit Title and Semantic Tag fields. Community builders shall be able to customize custom DataType's from predefined primitive types |
 | 4.1.8 | Recommendation | Customer | Platform shall provide users a way to relate communities or posts with recommendations from wikidata services. Platform shall provide suggestions to relate information to WikiData content using entered query text |
 | 4.1.9 | Front-end | Product | Platform front-end shall be mobile or web application |
-| 4.1.10 | Behaviour 1 | Customer | Customer wants users of this platform to be able to use stored content on a topic to accumulate data - global map to see all birds for bird watching example |
-| 4.1.11 | Behaviour 2 | Customer | Customer wants users of this platform to be able to get required information quickly on a structured data - matching disaster victims with donations example
+| 4.1.10 | Full-Text Search | Customer | Platform shall provide a full-text search funtion for users to search stored generic information inside communities. Users shall be able to query generic content with full-text search |
+| 4.1.11 | Filtered Search | Customer | Platform shall provide a custom search funtion for users to search stored information inside communities. Users shall be able to query stored custom content with filters on fields|
 | 4.1.12 | Cloud Hosting | Product | Project site should be hosted on the cloud and accessible any time |
-| 4.1.13 | Data Types | CSDT can use these data types (Image,Audio,Video,Text,Enumaration,Email,Url,Datetime,Integer |
-| 4.1.14 | Builder Role | Registered users can create new communities and also define community specific data types |
+| 4.1.13 | Data Types | Platform shall provide users a way to create Custom DataType's using primitive types Image, Audio, Video, Text, Enumaration, Email, Url, Datetime, Number} |
 
 ### 4.2. Non-Functional Requirements
 
@@ -173,4 +172,4 @@ Custom DataType posts can use the following field types;
 
 | Assumption No | Short Description | Details |
 |---------------|:-----------------:|:--------|
-| 5.1 | Alter CSDT | When builder alters CSDT definition, we wont care about versioning, our policy will be to show what we can |
+| 5.1 | Alter Custom DataType| When builders alters Custom DataType definition, the platform shall behave optimistic about orphaned information |
