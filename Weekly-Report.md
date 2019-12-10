@@ -72,5 +72,7 @@ Week         | Issue Id      | Task          | Duration      | Type of Work
 10 | 108 | Can not remove property from post type when there are instances | 60m | Bug
 10 | 86 | Create generic properties when creating a new datatype | 120m | Code
 10 | 64 | Create generic datatype when creating a new community | 60m | Code
-11 | 128 | Remove home | 5m | Code
-11 | 106 | Integrate wikidata tag query function | 240m | Code
+11 | 125 | Create requirements report | 240m | Documentation
+12 | 128 | Remove home | 5m | Code
+12 | 106 | Integrate wikidata tag query function | 480m | Code
+12 | 127 | Convert date to datetime | 30m | Code
