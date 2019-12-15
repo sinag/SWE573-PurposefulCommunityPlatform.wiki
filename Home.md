@@ -8,6 +8,7 @@ Project Details
 * [Requirements Specification](https://github.com/sinag/SWE-573/wiki/Requirements)
 * [Design Specification](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/wiki/Design-Documents)
 * [Mockups](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/wiki/Mockups)
+* [Licenses](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/wiki/Licenses)
 
 Documentation Guide
 ===================
