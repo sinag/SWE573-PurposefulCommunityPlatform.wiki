@@ -1,0 +1,6 @@
+Licences
+========
+* [Purposeful Community Platform License](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/LICENSE)
+* [PostgreSQL License](https://opensource.org/licenses/postgresql)
+* [Django License](https://github.com/django/django/blob/master/LICENSE)
+
