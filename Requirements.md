@@ -147,25 +147,27 @@ Custom DataType posts can use the following field types;
 ### 4.1. Functional Requirements 
 
 | Requirement | Short Description | Perspective | Details |
-|-------------|:-----------------:|:-----|:--------|
-| 4.1.1 | Register | User | Users shall be able to register to the platform if they need to join communities and create custom DataType's. Users shall be able to register by providing Firstname, Lastname, username, password details. If all fields are valid, then the user should be saved to the user table in database. After successful registration, platform should redirect to login page. |
-| 4.1.2 | Database | Product | Database used for the platform shall be MongoDB or PostgreSQL |
-| 4.1.3 | Programming Language | Product | Programming language used to implement the platform shall be Java or Python |
-| 4.1.4 | Roles | User | Platform shall provide users two user roles. 1) Community builder - Can define data types, create new communities 2) Community user - Can join communities, can create content on generic or predefined custom data types |
-| 4.1.5 | Content Evolution | User | Platform shall provide a way to evolve stored information. User created custom DataType's shall be evolved by adding or removing fields |
-| 4.1.6 | Generic Data Type | Product | Generic DataType shall have Title, Description and Semantic Tag fields |
-| 4.1.7 | Custom Data Types | Product | Custom DataType's shall inherit Title and Semantic Tag fields. Community builders shall be able to customize custom DataType's from predefined primitive types |
-| 4.1.8 | Recommendation | User | Platform shall provide users a way to relate communities or posts with recommendations from wikidata services. Platform shall provide suggestions to relate information to WikiData content using entered query text |
-| 4.1.9 | Front-end | Product | Platform front-end shall be mobile or web application |
-| 4.1.10 | Full-Text Search | User | Platform shall provide a full-text search function for users to search stored generic information inside communities. Users shall be able to query generic content with full-text search |
-| 4.1.11 | Filtered Search | User | Platform shall provide a custom search function for users to search stored information inside communities. Users shall be able to query stored custom content with filters on fields|
-| 4.1.12 | Data Types | User | Platform shall provide users a way to create Custom DataType's using primitive types Image, Audio, Video, Text, Enumaration, Email, Url, Datetime, Number} |
+|-------------|:-----------------:|:------------|:--------|
+| 4.1.1 | Register | User | Users shall be able to register to the platform by providing Firstname, Lastname, username, password details |
+| 4.1.2 | Reset Password | User | Users shall be able to reset their password using provided email address during registration
+| 4.1.3 | Create Community | User | Users shall be able to create new communities |
+| 4.1.4 | Define Data Types | User | Users shall be able to create predefined structures for storing information inside communities |
+| 4.1.5 | Content Evolution | User | Users shall be able to add or remove fields from predefined structures inside communities |
+| 4.1.6 | Generic Data Type | Product | Generic Data Type shall have Title, Description and Semantic Tag fields |
+| 4.1.7 | Custom Data Types | Product | Custom Data Type shall inherit Title and Semantic Tag fields |
+| 4.1.8 | WikiData Tags | User | Users shall be able to relate posts with recommendations from WikiData services on a query topic|
+| 4.1.9 | Full-Text Search | User | Users shall be able to search all community information stored using full-text search 
+| 4.1.10 | Filtered Search | User | Users shall be able to search information stored in predefined structures using fields from these structures as filters |
+| 4.1.11 | Data Types | Product| Platform shall provide users primitive types {Image, Audio, Video, Text, Enumaration, Email, Url, Datetime, Number} to be used when creating predefined structures to hold community specific information |
+| 4.1.12 | WikiData Recommendations | Product | Platform shall provide community recommendations to users using membership information and WikiData tags |
 
 ### 4.2. Non-Functional Requirements
 
 | Requirement No | Short Description | Type | Details |
 |--------|:-----------------:|:-----|:--------|
-| 4.2.1 | WikiData Tag Selection | Usability | Platform shall provide an easy to use way to select from recommended WikiData tags when entering Semantic Tag field data |
+| 4.2.1 | Database | Product | Database used for the platform shall be MongoDB or PostgreSQL |
+| 4.2.2 | Programming Language | Product | Programming language used to implement the platform shall be Java or Python |
+| 4.2.3 | Front-end | Product | Platform front-end shall be mobile or web application |
 
 ### 5. Assumptions
 
