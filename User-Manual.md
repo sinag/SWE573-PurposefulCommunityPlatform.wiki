@@ -104,7 +104,7 @@
 ![newdatatype3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype3.png)
 #### 4) Provide title and description and for custom post type to be created and click "Save" button
 ![newdatatype4](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype4.png)
-#### 5) User will be redirected to post type list page for selected community, click "View Fields" to add new properties to created post type 
+#### 5) User will be redirected to post type listing page for selected community, click "View Fields" to add new properties to created post type 
 ![newdatatype5](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype5.png)
 #### 6) Inherited fields from generic post type (title,description and semantic tags) can not be modified. Click "+" button to add a new field 
 ![newdatatype6](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype6.png)
