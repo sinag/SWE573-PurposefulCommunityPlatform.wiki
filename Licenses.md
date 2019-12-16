@@ -5,5 +5,5 @@ Licences
 * [Django License](https://github.com/django/django/blob/master/LICENSE)
 * [jQuery License](https://jquery.org/license/)
 * [Bootstrap License](https://getbootstrap.com/docs/4.0/about/license/)
-* [Select2](https://github.com/select2/select2/blob/develop/LICENSE.md)
+* [select2 License](https://github.com/select2/select2/blob/develop/LICENSE.md)
 
