@@ -166,7 +166,9 @@ Custom DataType posts can use the following field types;
 | 4.1.16 | Enumeration Field | User | When creating predefined structures to hold information inside a community, user shall be able to use a special field which allows them to select values from predefined options |
 | 4.1.17 | Upload Rich Content | User | Users shall be able to store rich content (Video, audio or image) inside communities |
 | 4.1.18 | Update Community | User | Community owner users shall be able to update community information |
-| 4.1.19 | Update Post | User | Users shall be able to update their posts |
+| 4.1.19 | Update Post | User | Users shall be able to update own posts |
+| 4.1.19 | Delete Post | User | Users shall be able to delete own posts |
+
 ### 4.2. Non-Functional Requirements
 
 | Requirement No | Short Description | Type | Details |
