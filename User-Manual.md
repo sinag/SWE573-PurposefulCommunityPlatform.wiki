@@ -125,7 +125,7 @@
 ![newcustompost2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newgenericpost2.png)
 #### 3) If there are posts inside a community, click "Post Types" button on navigation bar
 ![newcustompost3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newcustompost2.png)
-#### 4) Click "New Post" button on custom data type
+#### 4) Click "New Post" button on custom post type
 ![newcustompost4](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newcustompost3.png)
 #### 5) Provide values for custom post and click "Save" button
 ![newgenericpost3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newcustompost4.png)
