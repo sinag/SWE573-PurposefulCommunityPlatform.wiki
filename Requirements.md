@@ -162,10 +162,11 @@ Custom DataType posts can use the following field types;
 | 4.1.12 | WikiData Recommendations | Product | Platform shall provide community recommendations to users using membership information and WikiData tags |
 | 4.1.13 | Browse Anonymously | User | Users shall be able to view communities and read posts inside communities without registration |
 | 4.1.14 | Subscription | User | Registered users shall be able to subscribe to communities
-| 4.1.15 | Post | User | Registered users shall be able to post information to communities using generic or predefined structures
+| 4.1.15 | Post | User | Registered users shall be able to post information to communities using generic or predefined structures |
 | 4.1.16 | Enumeration Field | User | When creating predefined structures to hold information inside a community, user shall be able to use a special field which allows them to select values from predefined options |
-| 4.1.17 | Upload Rich Content | User | Users shall be able to store rich content (Video, audio or image) inside communities
-
+| 4.1.17 | Upload Rich Content | User | Users shall be able to store rich content (Video, audio or image) inside communities |
+| 4.1.18 | Update Community | User | Community owner users shall be able to update community information |
+| 4.1.19 | Update Post | User | Users shall be able to update their posts |
 ### 4.2. Non-Functional Requirements
 
 | Requirement No | Short Description | Type | Details |
