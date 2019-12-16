@@ -93,6 +93,7 @@
 * 4.1.6 - Content Evolution
 * 4.1.8 - Custom Data Type Structure
 * 4.1.22 - Required Field
+* 4.1.12 - Primitive Types
 
 ### Steps
 #### 1) As a registered user, click "Browse Community" to select the community where new custom post type will be created
@@ -107,13 +108,15 @@
 ![newdatatype5](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype5.png)
 #### 6) Inherited fields from generic post type (title,description and semantic tags) can not be modified. Click "+" button to add a new field 
 ![newdatatype6](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype6.png)
-#### 7) Provide name, select primitive type and if needed check required for field to be added and click save
+#### 7) Custom fields support these primitive types 
+![primitivetypes1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/primitivetypes1.png)
+#### 8) Provide name, select primitive type and if needed check required for field to be added and click save
 ![newdatatype7](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype7.png)
-#### 8) Added field appears on the list of fields for selected post type
+#### 9) Added field appears on the list of fields for selected post type
 ![newdatatype8](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype8.png)
-#### 9) Custom fields can be removed if necessary. Click trashcan image next to the property to be removed 
+#### 10) Custom fields can be removed if necessary. Click trashcan image next to the property to be removed 
 ![deletefield1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/deletefield1.png)
-#### 10) Confirm field removal
+#### 11) Confirm field removal
 ![deletefield2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/deletefield2.png)
 
 ## 9. Create new custom post
