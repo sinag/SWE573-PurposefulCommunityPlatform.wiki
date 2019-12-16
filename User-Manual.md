@@ -33,7 +33,7 @@
 #### 5) Password reset is complete, clickling "login page" link takes user to login page
 ![reset3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/resetpass5.png)
 
-## 4. Browse Communities
+## 4. Browse communities
 ### Related functional requirements
 * 4.1.14 - Browse Communities
 ### Steps
@@ -42,7 +42,7 @@
 #### 2) All posts inside this community (Generic/Custom) will be displayed as a list
 ![browse2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/browse2.png)
 
-## 5. Join Community
+## 5. Join community
 ### Related functional requirements
 * 4.1.15 - Subscription
 ### Steps
@@ -51,7 +51,7 @@
 #### 2) Confirm community subscription
 ![subscribe2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/subscribe2.png)
 
-## 6. Leave Community
+## 6. Leave community
 ### Related functional requirements
 * 4.1.15 - Subscription
 ### Steps
@@ -59,3 +59,12 @@
 ![unsubscribe1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/unsubscribe1.png)
 #### 2) Confirm operation
 ![unsubscribe2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/unsubscribe2.png)
+
+## 7. Create new community
+### Related functional requirements
+* 4.1.4 - Subscription
+### Steps
+#### 1) As a registered user, click "Create Community" button from navigation bar on homepage to create a new community
+![newcommunity1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newcommunity1.png)
+#### 2) Provide title and description for community to be created
+![newcommunity2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newcommunity2.png)
