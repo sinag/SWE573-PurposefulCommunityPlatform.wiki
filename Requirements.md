@@ -149,26 +149,27 @@ Custom DataType posts can use the following field types;
 | Requirement | Short Description | Perspective | Details |
 |-------------|:-----------------:|:------------|:--------|
 | 4.1.1 | Register | User | Users shall be able to register to the platform by providing Firstname, Lastname, username, password details |
-| 4.1.2 | Reset Password | User | Users shall be able to reset their password using provided email address during registration
-| 4.1.3 | Create Community | User | Registered users shall be able to create new communities |
-| 4.1.4 | Define Data Types | User | Registered users shall be able to create predefined structures for storing information inside communities |
-| 4.1.5 | Content Evolution | User | Users who are owners of a predefined structure shall be able to modify this predefined structure by adding or removing fields to evolve the stored information |
-| 4.1.6 | Generic Data Type Structure | Product | Generic Data Type shall have Title, Description and Semantic Tag fields |
-| 4.1.7 | Custom Data Type Structure | Product | Custom Data Type shall inherit Title and Semantic Tag fields and have user specified number of primitive types |
-| 4.1.8 | WikiData Tags | User | Users shall be able to relate posts with recommendations from WikiData services on a query topic|
-| 4.1.9 | Full-Text Search | User | Users shall be able to search all information stored inside communities using full-text search 
-| 4.1.10 | Filtered Search | User | Users shall be able to search information stored in predefined structures using fields from these structures as filters |
-| 4.1.11 | Data Types | Product| Platform shall provide users primitive types {Image, Audio, Video, Text, Enumaration, Email, Url, Datetime, Number} to be used when creating predefined structures to hold community specific information |
-| 4.1.12 | WikiData Recommendations | Product | Platform shall provide community recommendations to users using membership information and WikiData tags |
-| 4.1.13 | Browse Anonymously | User | Users shall be able to view communities and read posts inside communities without registration |
-| 4.1.14 | Subscription | User | Registered users shall be able to subscribe to communities
-| 4.1.15 | Post | User | Registered users shall be able to post information to communities using generic or predefined structures |
-| 4.1.16 | Enumeration Field | User | When creating predefined structures to hold information inside a community, user shall be able to use a special field which allows them to select values from predefined options |
-| 4.1.17 | Upload Rich Content | User | Users shall be able to store rich content (Video, audio or image) inside communities |
-| 4.1.18 | Update Community | User | Community owner users shall be able to update community information |
-| 4.1.19 | Update Post | User | Users shall be able to update own posts |
-| 4.1.19 | Delete Post | User | Users shall be able to delete own posts |
-| 4.1.20 | Required Field | User | Users shall be able to define required fields when creating predefined structures to store information inside a community |
+| 4.1.2 | Login | User | Users shall be able to login to the platform by providing username and password |
+| 4.1.3 | Reset Password | User | Users shall be able to reset their password using provided email address during registration
+| 4.1.4 | Create Community | User | Registered users shall be able to create new communities |
+| 4.1.5 | Define Data Types | User | Registered users shall be able to create predefined structures for storing information inside communities |
+| 4.1.6 | Content Evolution | User | Users who are owners of a predefined structure shall be able to modify this predefined structure by adding or removing fields to evolve the stored information |
+| 4.1.7 | Generic Data Type Structure | Product | Generic Data Type shall have Title, Description and Semantic Tag fields |
+| 4.1.8 | Custom Data Type Structure | Product | Custom Data Type shall inherit Title and Semantic Tag fields and have user specified number of primitive types |
+| 4.1.9 | WikiData Tags | User | Users shall be able to relate posts with recommendations from WikiData services on a query topic|
+| 4.1.10 | Full-Text Search | User | Users shall be able to search all information stored inside communities using full-text search 
+| 4.1.11 | Filtered Search | User | Users shall be able to search information stored in predefined structures using fields from these structures as filters |
+| 4.1.12 | Data Types | Product| Platform shall provide users primitive types {Image, Audio, Video, Text, Enumaration, Email, Url, Datetime, Number} to be used when creating predefined structures to hold community specific information |
+| 4.1.13 | WikiData Recommendations | Product | Platform shall provide community recommendations to users using membership information and WikiData tags |
+| 4.1.14 | Browse Anonymously | User | Users shall be able to view communities and read posts inside communities without registration |
+| 4.1.15 | Subscription | User | Registered users shall be able to subscribe to communities
+| 4.1.16 | Post | User | Registered users shall be able to post information to communities using generic or predefined structures |
+| 4.1.17 | Enumeration Field | User | When creating predefined structures to hold information inside a community, user shall be able to use a special field which allows them to select values from predefined options |
+| 4.1.18 | Upload Rich Content | User | Users shall be able to store rich content (Video, audio or image) inside communities |
+| 4.1.19 | Update Community | User | Community owner users shall be able to update community information |
+| 4.1.20 | Update Post | User | Users shall be able to update own posts |
+| 4.1.21 | Delete Post | User | Users shall be able to delete own posts |
+| 4.1.22 | Required Field | User | Users shall be able to define required fields when creating predefined structures to store information inside a community |
 
 ### 4.2. Non-Functional Requirements
 
