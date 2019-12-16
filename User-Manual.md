@@ -111,6 +111,10 @@
 ![newdatatype7](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype7.png)
 #### 8) Added field appears on the list of fields for selected post type
 ![newdatatype8](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype8.png)
+#### 9) Custom fields can be removed if necessary. Click trashcan image next to the property to be removed 
+![deletefield1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/deletefield1.png)
+#### 10) Confirm field removal
+![deletefield2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/deletefield2.png)
 
 ## 9. Create new custom post
 ### Related functional requirements
