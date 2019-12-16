@@ -10,6 +10,7 @@ Project Details
 * [Mockups](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/wiki/Mockups)
 * [Licenses](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/wiki/Licenses)
 * [User Manual](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/wiki/User-Manual)
+* [Technology Stack](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/wiki/Technology-Stack)
 
 Documentation Guide
 ===================
