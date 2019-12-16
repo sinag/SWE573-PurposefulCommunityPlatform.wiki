@@ -161,7 +161,7 @@ Custom DataType posts can use the following field types;
 | 4.1.11 | Filtered Search | User | Users shall be able to search information stored in predefined structures using fields from these structures as filters |
 | 4.1.12 | Data Types | Product| Platform shall provide users primitive types {Image, Audio, Video, Text, Enumaration, Email, Url, Datetime, Number} to be used when creating predefined structures to hold community specific information |
 | 4.1.13 | WikiData Recommendations | Product | Platform shall provide community recommendations to users using membership information and WikiData tags |
-| 4.1.14 | Browse Anonymously | User | Users shall be able to view communities and read posts inside communities without registration |
+| 4.1.14 | Browse Communities| User | Anonymous or registered users shall be able to view communities and read posts inside communities |
 | 4.1.15 | Subscription | User | Registered users shall be able to subscribe to communities
 | 4.1.16 | Post | User | Registered users shall be able to post information to communities using generic or predefined structures |
 | 4.1.17 | Enumeration Field | User | When creating predefined structures to hold information inside a community, user shall be able to use a special field which allows them to select values from predefined options |
