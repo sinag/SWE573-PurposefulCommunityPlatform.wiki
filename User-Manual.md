@@ -1,4 +1,4 @@
-## 1. Register new sser
+## 1. Register new user
 ### Related functional requirements
 * 4.1.1 - Register
 ### Steps
@@ -12,8 +12,19 @@
 * 4.1.2 - Login
 ### Steps
 #### 1) Click "Login" button on homepage
-![signup1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/login1.png)
+![login1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/login1.png)
 #### 2) Provide username and password and click "Login"
-![signup2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/login2.png)
+![login2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/login2.png)
 #### 3) User is redirected to home page and logged-in user menu is available on top right portion of the page inside navigation menu
-![signup2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/login3.png)
+![login3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/login3.png)
+
+## 3. Reset password
+### Related functional requirements
+* 4.1.3 - Reset password
+### Steps
+#### 1) Click "Forgot your password?" link on login page
+![reset1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/resetpass1.png)
+#### 2) Provide email account to send password reset instructions
+![reset2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/resetpass2.png)
+#### 3) Password reset instructions sent to provided email address is email address is valid
+![reset3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/resetpass3.png)
