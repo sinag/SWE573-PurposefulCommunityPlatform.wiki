@@ -32,3 +32,12 @@
 ![reset4](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/resetpass4.png)
 #### 5) Password reset is complete, clickling "login page" link takes user to login page
 ![reset3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/resetpass5.png)
+
+## 4. Browse Communities
+### Related functional requirements
+* 4.1.14 - Browse Communities
+### Steps
+#### 1) Click "Browse Community" button for community to be browsed on homepage
+![browse1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/browse1.png)
+#### 2) All posts inside this community (Generic/Custom) will be displayed as a list
+![browse2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/browse2.png)
