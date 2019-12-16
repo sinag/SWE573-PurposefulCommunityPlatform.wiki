@@ -87,7 +87,7 @@
 #### 5) Provide title, description and semantic tags for generic post and click "Save" button
 ![newgenericpost3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newgenericpost4.png)
 
-## 7. Create new custom data type
+## 8. Create new custom data type
 ### Related functional requirements
 * 4.1.5 - Define Data Types
 * 4.1.6 - Content Evolution
@@ -111,3 +111,21 @@
 ![newdatatype7](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype7.png)
 #### 8) Added field appears on the list of fields for selected post type
 ![newdatatype8](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype8.png)
+
+## 9. Create new custom post
+### Related functional requirements
+* 4.1.16 - Post
+* 4.1.9 - WikiData Tags
+* 4.1.8 - Custom Data Type Structure
+
+### Steps
+#### 1) As a registered user, click "Browse Community" to select the community where new custom post will be created
+![newcustompost1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newcustompost1.png)
+#### 2) If there are no posts inside a community, "There is nothing here" message will be display with a "New Post" button. Click "New Post button"
+![newcustompost2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newgenericpost2.png)
+#### 3) If there are posts inside a community, click "Post Types" button on navigation bar
+![newcustompost3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newcustompost2.png)
+#### 4) Click "New Post" button on custom data type
+![newcustompost4](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newcustompost3.png)
+#### 5) Provide values for custom post and click "Save" button
+![newgenericpost3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newcustompost4.png)
