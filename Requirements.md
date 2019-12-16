@@ -178,4 +178,4 @@ Custom DataType posts can use the following field types;
 
 | Assumption No | Short Description | Details |
 |---------------|:-----------------:|:--------|
-| 5.1 | Alter Custom DataType| When builders alters Custom DataType definition, the platform shall behave optimistic about orphaned information |
+| 5.1 | Alter Custom Data Type| When builders alters Custom Data Type definition, the platform shall behave optimistic about orphaned information |
