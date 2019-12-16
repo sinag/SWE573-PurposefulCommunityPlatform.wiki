@@ -95,7 +95,7 @@
 * 4.1.22 - Required Field
 
 ### Steps
-#### 1) As a registered user, click "Browse Community" to select the community where new data type will be created
+#### 1) As a registered user, click "Browse Community" to select the community where new custom post type will be created
 ![newdatatype1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype1.png)
 #### 2) Click "Post Types" button on navigation bar
 ![newdatatype2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype2.png)
@@ -103,9 +103,9 @@
 ![newdatatype3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype3.png)
 #### 4) Provide title and description and for custom post type to be created and click "Save" button
 ![newdatatype4](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype4.png)
-#### 5) User will be redirected to post type list page for selected community, click "View Properties" to add new properties to created post type 
+#### 5) User will be redirected to post type list page for selected community, click "View Fields" to add new properties to created post type 
 ![newdatatype5](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype5.png)
-#### 6) Inherited properties from generic post type (title,description and semantic tags) can not be modified. Click "+" button to add a new field 
+#### 6) Inherited fields from generic post type (title,description and semantic tags) can not be modified. Click "+" button to add a new field 
 ![newdatatype6](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype6.png)
 #### 7) Provide name and select primitive type for field to be added and click save
 ![newdatatype7](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype7.png)
