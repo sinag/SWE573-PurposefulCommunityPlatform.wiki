@@ -139,3 +139,13 @@
 ![updatepost1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/updatepost1.png)
 #### 2) Modify the values as required and click "Confirm" to save changes
 ![updatepost2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/updatepost2.png)
+
+## 11. Update community
+### Related functional requirements
+* 4.1.19 - Update Community
+
+### Steps
+#### 1) As the owner of the community, click "Update Community" when browsing the community to be updated
+![updatecommunity1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/updatecommunity1.png)
+#### 2) Modify the values as required and click "Confirm" to save changes
+![updatecommunity2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/updatecommunity2.png)
