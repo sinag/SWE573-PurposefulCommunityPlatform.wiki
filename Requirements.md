@@ -153,8 +153,8 @@ Custom DataType posts can use the following field types;
 | 4.1.3 | Create Community | User | Registered users shall be able to create new communities |
 | 4.1.4 | Define Data Types | User | Registered users shall be able to create predefined structures for storing information inside communities |
 | 4.1.5 | Content Evolution | User | Users who are owners of a predefined structure shall be able to modify this predefined structure by adding or removing fields to evolve the stored information |
-| 4.1.6 | Generic Data Type | Product | Generic Data Type shall have Title, Description and Semantic Tag fields |
-| 4.1.7 | Custom Data Types | Product | Custom Data Type shall inherit Title and Semantic Tag fields |
+| 4.1.6 | Generic Data Type Structure | Product | Generic Data Type shall have Title, Description and Semantic Tag fields |
+| 4.1.7 | Custom Data Type Structure | Product | Custom Data Type shall inherit Title and Semantic Tag fields and have user specified number of primitive types |
 | 4.1.8 | WikiData Tags | User | Users shall be able to relate posts with recommendations from WikiData services on a query topic|
 | 4.1.9 | Full-Text Search | User | Users shall be able to search all information stored inside communities using full-text search 
 | 4.1.10 | Filtered Search | User | Users shall be able to search information stored in predefined structures using fields from these structures as filters |
