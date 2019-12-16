@@ -107,7 +107,7 @@
 ![newdatatype5](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype5.png)
 #### 6) Inherited fields from generic post type (title,description and semantic tags) can not be modified. Click "+" button to add a new field 
 ![newdatatype6](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype6.png)
-#### 7) Provide name and select primitive type for field to be added and click save
+#### 7) Provide name, select primitive type and if needed check required for field to be added and click save
 ![newdatatype7](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype7.png)
 #### 8) Added field appears on the list of fields for selected post type
 ![newdatatype8](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype8.png)
