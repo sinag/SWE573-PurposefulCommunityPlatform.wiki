@@ -168,6 +168,7 @@ Custom DataType posts can use the following field types;
 | 4.1.18 | Update Community | User | Community owner users shall be able to update community information |
 | 4.1.19 | Update Post | User | Users shall be able to update own posts |
 | 4.1.19 | Delete Post | User | Users shall be able to delete own posts |
+| 4.1.20 | Required Field | User | Users shall be able to define required fields when creating predefined structures to store information inside a community |
 
 ### 4.2. Non-Functional Requirements
 
