@@ -192,7 +192,7 @@
 ![search2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/search2.png)
 #### 3) Click "Search" button on the post type where the filtered search will be run
 ![search3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/search3.png)
-#### 4) Enter one or more filter values for post type
+#### 4) Enter one or more filter values for post type and click "Search" to execute query
 ![search4](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/search4.png)
 #### 5) Matching results for given filter will be listed
 ![search5](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/search5.png)
