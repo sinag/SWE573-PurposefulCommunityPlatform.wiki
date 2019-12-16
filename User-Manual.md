@@ -41,3 +41,12 @@
 ![browse1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/browse1.png)
 #### 2) All posts inside this community (Generic/Custom) will be displayed as a list
 ![browse2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/browse2.png)
+
+## 5. Join Community
+### Related functional requirements
+* 4.1.15 - Subscription
+### Steps
+#### 1) Click "Join Community" button on homepage to subscribe to a community
+![subscribe1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/subscribe1.png)
+#### 2) Confirm community subscription
+![subscribe2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/subscribe2.png)
