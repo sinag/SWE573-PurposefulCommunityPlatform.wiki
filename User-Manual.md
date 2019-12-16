@@ -129,3 +129,13 @@
 ![newcustompost4](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newcustompost3.png)
 #### 5) Provide values for custom post and click "Save" button
 ![newgenericpost3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newcustompost4.png)
+
+## 10. Update post
+### Related functional requirements
+* 4.1.20 - Update Post
+
+### Steps
+#### 1) As the owner of the post, click "Update Post" when browsing the community which hosts the post to be updated
+![updatepost1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/updatepost1.png)
+#### 2) Modify the values as required and click "Confirm" to save changes
+![updatepost2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/updatepost2.png)
