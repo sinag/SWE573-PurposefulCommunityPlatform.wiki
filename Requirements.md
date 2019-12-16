@@ -165,7 +165,6 @@ Custom DataType posts can use the following field types;
 | 4.1.15 | Post | User | Registered users shall be able to post information to communities using generic or predefined structures
 | 4.1.16 | Enumeration Field | User | When creating predefined structures to hold information inside a community, user shall be able to use a special field which allows them to select values from predefined options |
 | 4.1.17 | Upload Rich Content | User | Users shall be able to store rich content (Video, audio or image) inside communities
-| 4.1.18 | Render Rich Content | Product | Platform shall render rich content (video, audio or image) using appropriate visual controls
 
 ### 4.2. Non-Functional Requirements
 
