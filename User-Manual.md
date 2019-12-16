@@ -73,15 +73,41 @@
 ### Related functional requirements
 * 4.1.16 - Post
 * 4.1.9 - WikiData Tags
+* 4.1.7 - Generic Data Type Structure
 
 ### Steps
 #### 1) As a registered user, click "Browse Community" to select the community where new post will be created
 ![newgenericpost1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newgenericpost1.png)
 #### 2) If there are no posts inside a community, "There is nothing here" message will be display with a "New Post" button. Click "New Post button"
 ![newgenericpost2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newgenericpost2.png)
-#### 3) If there are posts inside a community, click "Data Types" button on navigation bar
+#### 3) If there are posts inside a community, click "Post Types" button on navigation bar
 ![newdatatype2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype2.png)
 #### 4) Click "New Post" button on generic data type
 ![newgenericpost3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newgenericpost3.png)
 #### 5) Provide title, description and semantic tags for generic post and click "Save" button
 ![newgenericpost3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newgenericpost4.png)
+
+## 7. Create new custom data type
+### Related functional requirements
+* 4.1.5 - Define Data Types
+* 4.1.6 - Content Evolution
+* 4.1.8 - Custom Data Type Structure
+* 4.1.22 - Required Field
+
+### Steps
+#### 1) As a registered user, click "Browse Community" to select the community where new data type will be created
+![newdatatype1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype1.png)
+#### 2) Click "Post Types" button on navigation bar
+![newdatatype2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype2.png)
+#### 3) Click "New Post Type" button on navigation bar
+![newdatatype3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype3.png)
+#### 4) Provide title and description and for custom post type to be created and click "Save" button
+![newdatatype4](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype4.png)
+#### 5) User will be redirected to post type list page for selected community, click "View Properties" to add new properties to created post type 
+![newdatatype5](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype5.png)
+#### 6) Inherited properties from generic post type (title,description and semantic tags) can not be modified. Click "+" button to add a new field 
+![newdatatype6](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype6.png)
+#### 7) Provide name and select primitive type for field to be added and click save
+![newdatatype7](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype7.png)
+#### 8) Added field appears on the list of fields for selected post type
+![newdatatype8](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype8.png)
