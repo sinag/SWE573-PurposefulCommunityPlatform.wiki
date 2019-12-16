@@ -2,7 +2,7 @@
 ### Related functional requirements
 * 4.1.1 - Register
 ### Steps
-#### 1) Click "Sign-Up" button on homepage
+#### 1) As an anonymous user, click "Sign-Up" button on homepage
 ![signup1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/signup1.png)
 #### 2) Fill the form and click "Sign-Up"
 ![signup2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/signup2.png)
@@ -11,7 +11,7 @@
 ### Related functional requirements
 * 4.1.2 - Login
 ### Steps
-#### 1) Click "Login" button on homepage
+#### 1) As an anonymous user, click "Login" button on homepage
 ![login1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/login1.png)
 #### 2) Provide username and password and click "Login"
 ![login2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/login2.png)
@@ -22,7 +22,7 @@
 ### Related functional requirements
 * 4.1.3 - Reset password
 ### Steps
-#### 1) Click "Forgot your password?" link on login page
+#### 1) As an anonymous user, click "Forgot your password?" link on login page
 ![reset1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/resetpass1.png)
 #### 2) Provide email account to send password reset instructions
 ![reset2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/resetpass2.png)
@@ -37,7 +37,7 @@
 ### Related functional requirements
 * 4.1.14 - Browse Communities
 ### Steps
-#### 1) Click "Browse Community" button for community to be browsed on homepage
+#### 1) As an anonymous/registered user, click "Browse Community" button for community to be browsed on homepage
 ![browse1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/browse1.png)
 #### 2) All posts inside this community (Generic/Custom) will be displayed as a list
 ![browse2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/browse2.png)
@@ -46,7 +46,7 @@
 ### Related functional requirements
 * 4.1.15 - Subscription
 ### Steps
-#### 1) Click "Join Community" button on homepage to subscribe to a community
+#### 1) As a registered user, click "Join Community" button on homepage to subscribe to a community
 ![subscribe1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/subscribe1.png)
 #### 2) Confirm community subscription
 ![subscribe2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/subscribe2.png)
