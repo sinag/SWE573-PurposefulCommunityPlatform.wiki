@@ -68,3 +68,20 @@
 ![newcommunity1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newcommunity1.png)
 #### 2) Provide title and description for community to be created and click "Save"
 ![newcommunity2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newcommunity2.png)
+
+## 7. Create new generic post
+### Related functional requirements
+* 4.1.16 - Post
+* 4.1.9 - WikiData Tags
+
+### Steps
+#### 1) As a registered user, click "Browse Community" to select the community where new post will be created
+![newgenericpost1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newgenericpost1.png)
+#### 2) If there are no posts inside a community, "There is nothing here" message will be display with a "New Post" button. Click "New Post button"
+![newgenericpost2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newgenericpost2.png)
+#### 3) If there are posts inside a community, click "Data Types" button on navigation bar
+![newdatatype2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newdatatype2.png)
+#### 4) Click "New Post" button on generic data type
+![newgenericpost3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newgenericpost3.png)
+#### 5) Provide title, description and semantic tags for generic post and click "Save" button
+![newgenericpost3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newgenericpost4.png)
