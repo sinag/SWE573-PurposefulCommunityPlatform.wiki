@@ -50,3 +50,12 @@
 ![subscribe1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/subscribe1.png)
 #### 2) Confirm community subscription
 ![subscribe2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/subscribe2.png)
+
+## 6. Leave Community
+### Related functional requirements
+* 4.1.15 - Subscription
+### Steps
+#### 1) As a registered and already subscribed user, click "Leave Community" button on homepage to unsubscribe from a community
+![unsubscribe1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/unsubscribe1.png)
+#### 2) Confirm operation
+![unsubscribe2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/unsubscribe2.png)
