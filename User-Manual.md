@@ -28,3 +28,7 @@
 ![reset2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/resetpass2.png)
 #### 3) Password reset instructions sent to provided email address is email address is valid
 ![reset3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/resetpass3.png)
+#### 4) Password reset link displays new password dialog
+![reset4](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/resetpass4.png)
+#### 5) Password reset is complete, clickling "login page" link takes user to login page
+![reset3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/resetpass5.png)
