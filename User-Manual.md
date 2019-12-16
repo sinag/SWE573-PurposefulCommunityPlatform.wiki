@@ -180,3 +180,19 @@
 ![wikidatatag3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/wikidatatag3.png)
 #### 4) Clicking the item from results list add the item to validated tags
 ![wikidatatag4](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/wikidatatag4.png)
+
+## 14. Search
+### Related functional requirements
+* 4.1.11 - Filtered Search
+
+### Steps
+#### 1) Browse to the community which has the post type where filtered search will be run
+![search1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/search1.png)
+#### 2) Click "Post Types" button on navigation bar to view list of post types for this community
+![search2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/search2.png)
+#### 3) Click "Search" button on the post type where the filtered search will be run
+![search3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/search3.png)
+#### 4) Enter one or more filter values for post type
+![search4](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/search4.png)
+#### 5) Matching results for given filter will be listed
+![search5](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/search5.png)
