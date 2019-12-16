@@ -62,9 +62,9 @@
 
 ## 7. Create new community
 ### Related functional requirements
-* 4.1.4 - Subscription
+* 4.1.4 - Create Community
 ### Steps
 #### 1) As a registered user, click "Create Community" button from navigation bar on homepage to create a new community
 ![newcommunity1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newcommunity1.png)
-#### 2) Provide title and description for community to be created
+#### 2) Provide title and description for community to be created and click "Save"
 ![newcommunity2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/newcommunity2.png)
