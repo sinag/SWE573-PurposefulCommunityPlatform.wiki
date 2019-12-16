@@ -156,3 +156,27 @@
 ![updatecommunity1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/updatecommunity1.png)
 #### 2) Modify the values as required and click "Update" to save changes
 ![updatecommunity2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/updatecommunity2.png)
+
+## 12. Delete post
+### Related functional requirements
+* 4.1.21 - Delete Post
+
+### Steps
+#### 1) As the owner of the post, click "Delete Post" when browsing the community which hosts the post to be deleted
+![deletepost1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/deletepost1.png)
+#### 2) Click "Confirm" to delete post
+![deletepost2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/deletepost2.png)
+
+## 13. WikiData Tags
+### Related functional requirements
+* 4.1.9 - WikiData Tags
+
+### Steps
+#### 1) When creating/updating posts "Semantic Tags" field has a special user interface to simlify tag selection. Type at least 3 characters in "Semantic Tags" field to query WikiData and show related results.
+![wikidatatag1](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/wikidatatag1.png)
+#### 2) Click item from list to add tag to validated tags
+![wikidatatag2](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/wikidatatag2.png)
+#### 3) "Semantic Tags" field supports multiple tags, make another query to fetch WikiData results
+![wikidatatag3](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/wikidatatag3.png)
+#### 4) Clicking the item from results list add the item to validated tags
+![wikidatatag4](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/blob/master/documents/usermanualimages/wikidatatag4.png)
