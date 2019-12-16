@@ -6,6 +6,7 @@ Sitemap
 * [Design Specification](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/wiki/Design-Documents)
 * [Licenses](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/wiki/Licenses)
 * [Technology Stack](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/wiki/Technology-Stack)
+* [Deployment Guide](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/wiki/Deployment)
 * [User Manual](https://github.com/sinag/SWE573-PurposefulCommunityPlatform/wiki/User-Manual)
 * [Mockups](https://github.com/sinag/SWE573-PurposefullCommunityPlatform/wiki/Mockups)
 * [Abbreviations](https://github.com/sinag/SWE-573/wiki/Abbreviations)
